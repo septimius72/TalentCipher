@@ -1,0 +1,2418 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TALENT_CIPHER // High-Signal Technical & Executive Recruiting</title>
+  <meta name="description" content="Candid, no-fluff technical recruiting between high-growth engineering leadership and the top 1% of Staff+ ICs in AI/ML, Distributed Infrastructure, and Security." />
+
+  <!-- Dynamic Favicon (Swaps between favicon-light.ico and favicon-dark.ico) -->
+  <link id="dynamic-favicon" rel="icon" href="./favicon-light.ico" type="image/x-icon" />
+  <link id="dynamic-shortcut-icon" rel="shortcut icon" href="./favicon-light.ico" type="image/x-icon" />
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+          },
+          colors: {
+            obsidian: '#09090B',
+            surfaceDark: '#121216',
+            borderDark: '#27272A',
+            emeraldSignal: '#10B981',
+            emeraldDeep: '#059669',
+            tealAccent: '#0D9488',
+            amberWarn: '#F59E0B',
+            cyanAccent: '#38BDF8',
+          },
+          boxShadow: {
+            'emerald-glow': '0 0 28px -6px rgba(16, 185, 129, 0.35)',
+            'soft-light': '0 10px 30px -14px rgba(15, 23, 42, 0.08)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root { color-scheme: light; }
+    html.dark { color-scheme: dark; }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      overflow-x: hidden;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    /* ===================================================================== */
+    /* UNIFIED MOVING CRYPTOGRAPHIC GRID & AMBIENT RADAR BEAMS               */
+    /* ===================================================================== */
+    @keyframes gridPan {
+      0% { background-position: 0 0, 0 0; }
+      100% { background-position: 40px 40px, 40px 40px; }
+    }
+
+    .bg-cipher-grid-animated {
+      background-size: 40px 40px;
+      background-image:
+        linear-gradient(to right, rgba(15, 23, 42, 0.055) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 23, 42, 0.055) 1px, transparent 1px);
+      animation: gridPan 14s linear infinite;
+    }
+
+    html.dark .bg-cipher-grid-animated {
+      background-image:
+        linear-gradient(to right, rgba(39, 39, 42, 0.38) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(39, 39, 42, 0.38) 1px, transparent 1px);
+    }
+
+    @keyframes beamSweepX {
+      0% { transform: translateX(-35%); opacity: 0; }
+      20% { opacity: 0.7; }
+      80% { opacity: 0.7; }
+      100% { transform: translateX(135%); opacity: 0; }
+    }
+
+    @keyframes beamSweepY {
+      0% { transform: translateY(-35%); opacity: 0; }
+      20% { opacity: 0.5; }
+      80% { opacity: 0.5; }
+      100% { transform: translateY(135%); opacity: 0; }
+    }
+
+    @keyframes ambientDrift {
+      0%, 100% { transform: translate(-50%, 0) scale(1); opacity: 0.09; }
+      50% { transform: translate(-44%, 22px) scale(1.1); opacity: 0.15; }
+    }
+
+    .radar-beam-x {
+      position: absolute; top: 22%; left: 0; width: 45vw; height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(5, 150, 105, 0.55), rgba(13, 148, 136, 0.35), transparent);
+      animation: beamSweepX 11s ease-in-out infinite;
+    }
+    .radar-beam-x-2 {
+      position: absolute; top: 66%; left: 0; width: 38vw; height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(13, 148, 136, 0.45), rgba(16, 185, 129, 0.3), transparent);
+      animation: beamSweepX 15s ease-in-out infinite;
+      animation-delay: -6s;
+    }
+    .radar-beam-y {
+      position: absolute; top: 0; left: 28%; width: 1px; height: 40vh;
+      background: linear-gradient(180deg, transparent, rgba(16, 185, 129, 0.45), transparent);
+      animation: beamSweepY 13s ease-in-out infinite;
+      animation-delay: -3s;
+    }
+    .ambient-orb-emerald {
+      animation: ambientDrift 12s ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .bg-cipher-grid-animated, .radar-beam-x, .radar-beam-x-2, .radar-beam-y, .ambient-orb-emerald {
+        animation: none !important;
+      }
+    }
+
+    .cipher-card {
+      transition: border-color 0.22s ease, box-shadow 0.22s ease, transform 0.22s ease;
+    }
+    .cipher-card:hover {
+      border-color: rgba(16, 185, 129, 0.52);
+    }
+
+    .spring-bar {
+      transition: width 0.65s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    @keyframes sparkDraw {
+      from { stroke-dashoffset: 160; }
+      to { stroke-dashoffset: 0; }
+    }
+    .sparkline-path {
+      stroke-dasharray: 160;
+      stroke-dashoffset: 0;
+      animation: sparkDraw 1.6s ease-out forwards;
+    }
+
+    .redacted-chip {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.18rem 0.55rem;
+      border-radius: 0.375rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      cursor: pointer;
+      user-select: none;
+      transition: all 0.2s ease;
+    }
+    .redacted-chip.is-locked {
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px dashed rgba(5, 150, 105, 0.5);
+      color: #059669;
+    }
+    html.dark .redacted-chip.is-locked {
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px dashed rgba(16, 185, 129, 0.5);
+      color: #10B981;
+    }
+    .redacted-chip.is-locked:hover {
+      background: rgba(16, 185, 129, 0.18);
+      transform: translateY(-1px);
+    }
+    .redacted-chip.is-decrypted {
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      color: #047857;
+      cursor: default;
+    }
+    html.dark .redacted-chip.is-decrypted { color: #34D399; }
+
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .cursor-blink { animation: blink 1.05s steps(1, end) infinite; }
+
+    @keyframes tickerScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .ticker-track {
+      display: flex;
+      width: max-content;
+      animation: tickerScroll 42s linear infinite;
+    }
+    .ticker-wrap:hover .ticker-track { animation-play-state: paused; }
+
+    input[type="range"].cipher-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 6px;
+      background: #E2E8F0;
+      border-radius: 9999px;
+      outline: none;
+    }
+    html.dark input[type="range"].cipher-slider { background: #27272A; }
+    input[type="range"].cipher-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 17px;
+      height: 17px;
+      border-radius: 50%;
+      background: #059669;
+      border: 2px solid #FFFFFF;
+      box-shadow: 0 0 10px rgba(16, 185, 129, 0.5);
+      cursor: pointer;
+    }
+    html.dark input[type="range"].cipher-slider::-webkit-slider-thumb {
+      background: #10B981;
+      border-color: #09090B;
+    }
+    input[type="range"].cipher-slider::-moz-range-thumb {
+      width: 17px;
+      height: 17px;
+      border-radius: 50%;
+      background: #059669;
+      border: 2px solid #FFFFFF;
+      box-shadow: 0 0 10px rgba(16, 185, 129, 0.5);
+      cursor: pointer;
+    }
+
+    .fade-swap { animation: fadeSwap 0.25s ease-out; }
+    @keyframes fadeSwap {
+      from { opacity: 0; transform: translateY(5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="bg-[#FAFAFA] dark:bg-obsidian text-slate-900 dark:text-zinc-100 antialiased selection:bg-emeraldSignal/25 selection:text-emerald-700 dark:selection:text-emeraldSignal">
+
+  <!-- ===================================================================== -->
+  <!-- UNIFIED MOVING BACKGROUND LAYER                                       -->
+  <!-- ===================================================================== -->
+  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
+    <div class="absolute inset-0 bg-cipher-grid-animated"></div>
+    <div class="radar-beam-x"></div>
+    <div class="radar-beam-x-2"></div>
+    <div class="radar-beam-y"></div>
+    <div class="ambient-orb-emerald absolute top-0 left-1/2 w-[780px] h-[360px] bg-emerald-400/20 dark:bg-emeraldSignal/15 rounded-full blur-[140px]"></div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 1. LIVE TELEMETRY TICKER                                              -->
+  <!-- ===================================================================== -->
+  <div class="relative z-40 border-b border-emerald-200/80 dark:border-borderDark bg-emerald-50/90 dark:bg-surfaceDark/95 text-slate-700 dark:text-zinc-300 backdrop-blur-md transition-colors">
+    <div class="ticker-wrap overflow-hidden py-2">
+      <div class="ticker-track font-mono text-[11px] sm:text-xs tracking-wide">
+        <div class="flex items-center gap-8 pr-8 whitespace-nowrap">
+          <span class="flex items-center gap-2">
+            <span class="inline-block w-1.5 h-1.5 rounded-full bg-emeraldDeep dark:bg-emeraldSignal animate-pulse"></span>
+            <span class="text-emerald-700 dark:text-emeraldSignal font-semibold">LIVE SIGNAL:</span>
+            <span>Staff AI Infra Lead (ex-Anthropic) reviewing Series B offers</span>
+          </span>
+          <span class="text-emerald-300 dark:text-zinc-700">//</span>
+          <span>
+            <span class="text-teal-700 dark:text-teal-400 font-medium">BENCHMARK:</span> Median Staff Security TC: <span class="text-slate-950 dark:text-white font-semibold">$640k</span> (2026 Q4)
+          </span>
+          <span class="text-emerald-300 dark:text-zinc-700">//</span>
+          <span>
+            <span class="text-amber-700 dark:text-amberWarn font-medium">FEE DELTA:</span> TalentCipher 19% vs. 25% standard agency — avg <span class="text-slate-950 dark:text-white font-semibold">$18k+</span> saved per hire
+          </span>
+          <span class="text-emerald-300 dark:text-zinc-700">//</span>
+          <span>
+            <span class="text-emerald-700 dark:text-emeraldSignal font-medium">RETENTION:</span> 96.8% 18-month retention across Staff+ placements
+          </span>
+          <span class="text-emerald-300 dark:text-zinc-700">//</span>
+          <span>
+            <span class="text-teal-700 dark:text-teal-400 font-medium">SHORTCUT:</span> Press <span class="text-slate-950 dark:text-white font-semibold">Cmd+K</span> / <span class="text-slate-950 dark:text-white font-semibold">Ctrl+K</span> for Command Palette
+          </span>
+          <span class="text-emerald-300 dark:text-zinc-700">//</span>
+        </div>
+        <div class="flex items-center gap-8 pr-8 whitespace-nowrap" aria-hidden="true">
+          <span class="flex items-center gap-2">
+            <span class="inline-block w-1.5 h-1.5 rounded-full bg-emeraldDeep dark:bg-emeraldSignal animate-pulse"></span>
+            <span class="text-emerald-700 dark:text-emeraldSignal font-semibold">LIVE SIGNAL:</span>
+            <span>Staff AI Infra Lead (ex-Anthropic) reviewing Series B offers</span>
+          </span>
+          <span class="text-emerald-300 dark:text-zinc-700">//</span>
+          <span>
+            <span class="text-teal-700 dark:text-teal-400 font-medium">BENCHMARK:</span> Median Staff Security TC: <span class="text-slate-950 dark:text-white font-semibold">$640k</span> (2026 Q4)
+          </span>
+          <span class="text-emerald-300 dark:text-zinc-700">//</span>
+          <span>
+            <span class="text-amber-700 dark:text-amberWarn font-medium">FEE DELTA:</span> TalentCipher 19% vs. 25% standard agency — avg <span class="text-slate-950 dark:text-white font-semibold">$18k+</span> saved per hire
+          </span>
+          <span class="text-emerald-300 dark:text-zinc-700">//</span>
+          <span>
+            <span class="text-emerald-700 dark:text-emeraldSignal font-medium">RETENTION:</span> 96.8% 18-month retention across Staff+ placements
+          </span>
+          <span class="text-emerald-300 dark:text-zinc-700">//</span>
+          <span>
+            <span class="text-teal-700 dark:text-teal-400 font-medium">SHORTCUT:</span> Press <span class="text-slate-950 dark:text-white font-semibold">Cmd+K</span> / <span class="text-slate-950 dark:text-white font-semibold">Ctrl+K</span> for Command Palette
+          </span>
+          <span class="text-emerald-300 dark:text-zinc-700">//</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 2. STICKY NAVIGATION BAR                                              -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-30 border-b border-slate-200/90 dark:border-borderDark/90 bg-white/85 dark:bg-obsidian/85 backdrop-blur-xl transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="#" class="flex items-center gap-3 group">
+          <img
+            id="nav-logo-img"
+            src="./logo-circular-light.png"
+            alt="TalentCipher Logo"
+            class="w-8 h-8 sm:w-9 sm:h-9 rounded-full object-cover border border-slate-200 dark:border-borderDark group-hover:border-emeraldDeep dark:group-hover:border-emeraldSignal transition-colors shrink-0"
+          />
+          <span class="font-mono text-sm sm:text-base font-bold tracking-tight text-slate-900 dark:text-zinc-100 group-hover:text-emeraldDeep dark:group-hover:text-emeraldSignal transition-colors">
+            TALENT_CIPHER <span class="text-slate-400 dark:text-zinc-500 font-normal">//</span> <span class="text-emeraldDeep dark:text-emeraldSignal">[01]</span>
+          </span>
+          <span class="hidden lg:inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full border border-emerald-200 dark:border-emeraldSignal/30 bg-emerald-50 dark:bg-emeraldSignal/10 font-mono text-[10px] font-medium text-emerald-700 dark:text-emeraldSignal tracking-wider">
+            <span class="w-1.5 h-1.5 rounded-full bg-emeraldDeep dark:bg-emeraldSignal animate-pulse"></span>
+            NETWORK: ACTIVE
+          </span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600 dark:text-zinc-400">
+          <a href="#interactive-leverage" class="hover:text-slate-900 dark:hover:text-white transition-colors">Interactive Ledgers</a>
+          <a href="#funnel-simulator" class="hover:text-slate-900 dark:hover:text-white transition-colors">Funnel Simulator</a>
+          <a href="#the-cipher" class="hover:text-slate-900 dark:hover:text-white transition-colors">The Thesis</a>
+          <a href="#decrypted-placements" class="hover:text-slate-900 dark:hover:text-white transition-colors">Placements</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <button
+            type="button"
+            id="theme-toggle-btn"
+            onclick="toggleTheme()"
+            aria-label="Toggle Light/Dark theme"
+            title="Switch between Light and Dark Mode"
+            class="inline-flex items-center justify-center p-2 rounded-md border border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-surfaceDark text-slate-600 dark:text-zinc-300 hover:text-emeraldDeep dark:hover:text-emeraldSignal transition-colors cursor-pointer"
+          >
+            <svg id="icon-moon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+            </svg>
+            <svg id="icon-sun" class="w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="5" />
+              <path stroke-linecap="round" d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            onclick="openCmdPalette()"
+            title="Open Command Palette (Cmd+K / Ctrl+K)"
+            class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-surfaceDark text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-white font-mono text-[11px] transition-colors cursor-pointer"
+          >
+            <span class="text-emeraldDeep dark:text-emeraldSignal">&gt;_</span>
+            <kbd class="px-1 py-0.5 rounded bg-white dark:bg-obsidian border border-slate-200 dark:border-borderDark text-[10px]">⌘K</kbd>
+          </button>
+
+          <button
+            type="button"
+            onclick="openIntakeModal()"
+            id="nav-cta-btn"
+            class="inline-flex items-center gap-2 px-3.5 sm:px-4 py-2 rounded-md bg-emeraldDeep dark:bg-emeraldSignal text-white dark:text-obsidian font-mono text-xs font-semibold tracking-tight hover:bg-emerald-700 dark:hover:bg-emerald-400 transition-all shadow-emerald-glow cursor-pointer"
+          >
+            <span id="nav-cta-label">INITIATE_CALIBRATION</span>
+            <span aria-hidden="true">→</span>
+          </button>
+
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            aria-label="Toggle navigation menu"
+            class="md:hidden inline-flex items-center justify-center p-2 rounded-md border border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-surfaceDark text-slate-600 dark:text-zinc-400"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-slate-200 dark:border-borderDark/70 space-y-2">
+        <div class="flex items-center justify-between pb-2">
+          <span class="flex items-center gap-2 font-mono text-[10px] text-emeraldDeep dark:text-emeraldSignal">
+            <span class="w-1.5 h-1.5 rounded-full bg-emeraldDeep dark:bg-emeraldSignal animate-pulse"></span>
+            NETWORK: ACTIVE
+          </span>
+          <button type="button" onclick="openCmdPalette()" class="font-mono text-[11px] text-tealAccent dark:text-cyanAccent underline">Open Command Palette</button>
+        </div>
+        <a href="#interactive-leverage" class="mobile-nav-link block py-1.5 text-sm text-slate-600 dark:text-zinc-400">Interactive Ledgers</a>
+        <a href="#funnel-simulator" class="mobile-nav-link block py-1.5 text-sm text-slate-600 dark:text-zinc-400">Funnel Simulator</a>
+        <a href="#the-cipher" class="mobile-nav-link block py-1.5 text-sm text-slate-600 dark:text-zinc-400">The Thesis</a>
+        <a href="#decrypted-placements" class="mobile-nav-link block py-1.5 text-sm text-slate-600 dark:text-zinc-400">Placements</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+
+    <!-- ===================================================================== -->
+    <!-- 3. HERO SECTION + LIVE SPARKLINE TELEMETRY STRIP                      -->
+    <!-- ===================================================================== -->
+    <section class="pt-14 pb-16 sm:pt-20 sm:pb-24 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-5xl mx-auto text-center">
+
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-slate-200 dark:border-borderDark bg-white/90 dark:bg-surfaceDark/90 shadow-sm font-mono text-[11px] sm:text-xs text-slate-600 dark:text-zinc-400 mb-8">
+          <span class="text-emeraldDeep dark:text-emeraldSignal font-bold">&gt;_</span>
+          <span id="hero-eyebrow" class="cipher-text" data-text="OFF-THE-RECORD TECHNICAL RECRUITING // AI · INFRA · SECURITY">OFF-THE-RECORD TECHNICAL RECRUITING // AI · INFRA · SECURITY</span>
+          <span class="inline-block w-1.5 h-3.5 bg-emeraldDeep dark:bg-emeraldSignal cursor-blink"></span>
+        </div>
+
+        <div class="flex justify-center mb-10">
+          <div
+            role="tablist"
+            aria-label="Select audience mode"
+            class="inline-grid grid-cols-1 sm:grid-cols-2 p-1.5 rounded-xl bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-2xl w-full max-w-2xl gap-1.5"
+          >
+            <button
+              type="button"
+              role="tab"
+              id="toggle-leaders"
+              aria-selected="true"
+              onclick="setPersona('leaders')"
+              class="persona-tab flex items-center justify-center gap-2.5 px-4 py-3 rounded-lg font-mono text-xs sm:text-[13px] font-semibold transition-all cursor-pointer bg-emeraldDeep dark:bg-emeraldSignal text-white dark:text-obsidian shadow-emerald-glow"
+            >
+              <span class="inline-block w-2 h-2 rounded-full bg-white dark:bg-obsidian" id="dot-leaders"></span>
+              <span>FOR HIRING LEADERS <span class="opacity-85 font-normal hidden sm:inline">(Founders / VPEs)</span></span>
+            </button>
+
+            <button
+              type="button"
+              role="tab"
+              id="toggle-engineers"
+              aria-selected="false"
+              onclick="setPersona('engineers')"
+              class="persona-tab flex items-center justify-center gap-2.5 px-4 py-3 rounded-lg font-mono text-xs sm:text-[13px] font-semibold transition-all cursor-pointer text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-white bg-transparent"
+            >
+              <span class="inline-block w-2 h-2 rounded-full bg-slate-300 dark:bg-zinc-600" id="dot-engineers"></span>
+              <span>FOR STAFF+ ENGINEERS <span class="opacity-80 font-normal hidden sm:inline">(AI / Infra / Security)</span></span>
+            </button>
+          </div>
+        </div>
+
+        <h1 id="hero-headline" class="text-3xl sm:text-5xl lg:text-[58px] font-bold tracking-tight text-slate-950 dark:text-zinc-100 leading-[1.08] max-w-4xl mx-auto mb-6">
+          Stop losing Staff+ hires to broken loops and agency spam.
+        </h1>
+
+        <p id="hero-subheadline" class="text-base sm:text-lg lg:text-xl text-slate-600 dark:text-zinc-400 max-w-2xl mx-auto leading-relaxed mb-10">
+          We sit directly between Series A–C engineering leadership and the top 1% of Staff/Principal ICs in AI/ML, Distributed Systems, and Security. No keyword-matching sourcers. No bloated slates. Just 3–5 calibrated builders who ship.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 mb-14">
+          <button
+            type="button"
+            onclick="openIntakeModal()"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-lg bg-emeraldDeep dark:bg-emeraldSignal text-white dark:text-obsidian font-mono text-sm font-bold hover:bg-emerald-700 dark:hover:bg-emerald-400 transition-all shadow-emerald-glow cursor-pointer"
+          >
+            <span id="hero-primary-cta-text">Request a Candidate Calibration</span>
+            <span aria-hidden="true">→</span>
+          </button>
+
+          <a
+            href="#interactive-leverage"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg border border-slate-300 dark:border-borderDark bg-white dark:bg-surfaceDark text-slate-800 dark:text-zinc-100 font-mono text-sm font-medium hover:border-emeraldDeep dark:hover:border-zinc-500 transition-all shadow-sm"
+          >
+            <span id="hero-secondary-cta-text">Open 4 Interactive Leader Ledgers</span>
+            <span class="text-emeraldDeep dark:text-emeraldSignal">↓</span>
+          </a>
+        </div>
+
+        <!-- Telemetry Proof Strip WITH LIVE MARKET SPARKLINES -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 max-w-5xl mx-auto text-left">
+          <div class="cipher-card p-4 rounded-xl bg-white/95 dark:bg-surfaceDark/90 border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none">
+            <div class="flex items-center justify-between mb-1">
+              <span class="font-mono text-[10px] text-slate-500 dark:text-zinc-400 uppercase tracking-wider">Time-to-Close</span>
+              <span class="font-mono text-[10px] text-emeraldDeep dark:text-emeraldSignal font-semibold">-72% vs avg</span>
+            </div>
+            <div class="flex items-end justify-between gap-2">
+              <div>
+                <div class="font-mono text-xl sm:text-2xl font-bold text-emeraldDeep dark:text-emeraldSignal" id="stat-1">21 Days</div>
+                <div class="text-[11px] text-slate-500 dark:text-zinc-400 mt-0.5" id="stat-1-sub">vs. 114-day avg</div>
+              </div>
+              <svg class="w-14 h-8 shrink-0" viewBox="0 0 60 28" fill="none">
+                <path class="sparkline-path" d="M2 6 L16 10 L30 16 L44 21 L58 24" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="cipher-card p-4 rounded-xl bg-white/95 dark:bg-surfaceDark/90 border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none">
+            <div class="flex items-center justify-between mb-1">
+              <span class="font-mono text-[10px] text-slate-500 dark:text-zinc-400 uppercase tracking-wider">Fee Structure</span>
+              <span class="font-mono text-[10px] text-teal-600 dark:text-teal-400 font-semibold">-24% fee</span>
+            </div>
+            <div class="flex items-end justify-between gap-2">
+              <div>
+                <div class="font-mono text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100" id="stat-2">19% Flat</div>
+                <div class="text-[11px] text-slate-500 dark:text-zinc-400 mt-0.5" id="stat-2-sub">vs. 25% agency</div>
+              </div>
+              <svg class="w-14 h-8 shrink-0" viewBox="0 0 60 28" fill="none">
+                <path class="sparkline-path" d="M2 18 L18 18 L34 12 L48 12 L58 8" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="cipher-card p-4 rounded-xl bg-white/95 dark:bg-surfaceDark/90 border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none">
+            <div class="flex items-center justify-between mb-1">
+              <span class="font-mono text-[10px] text-slate-500 dark:text-zinc-400 uppercase tracking-wider">18-Mo Retention</span>
+              <span class="font-mono text-[10px] text-emeraldDeep dark:text-emeraldSignal font-semibold">AI/Infra</span>
+            </div>
+            <div class="flex items-end justify-between gap-2">
+              <div>
+                <div class="font-mono text-xl sm:text-2xl font-bold text-slate-900 dark:text-zinc-100" id="stat-3">96.8%</div>
+                <div class="text-[11px] text-slate-500 dark:text-zinc-400 mt-0.5" id="stat-3-sub">Verified Staff+</div>
+              </div>
+              <svg class="w-14 h-8 shrink-0" viewBox="0 0 60 28" fill="none">
+                <path class="sparkline-path" d="M2 22 L16 18 L30 14 L44 9 L58 5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="cipher-card p-4 rounded-xl bg-white/95 dark:bg-surfaceDark/90 border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none">
+            <div class="flex items-center justify-between mb-1">
+              <span class="font-mono text-[10px] text-slate-500 dark:text-zinc-400 uppercase tracking-wider">AI Demand Index</span>
+              <span class="font-mono text-[10px] text-emeraldDeep dark:text-emeraldSignal font-semibold">+44% QoQ</span>
+            </div>
+            <div class="flex items-end justify-between gap-2">
+              <div>
+                <div class="font-mono text-xl sm:text-2xl font-bold text-tealAccent dark:text-cyanAccent" id="stat-4">Top 1%</div>
+                <div class="text-[11px] text-slate-500 dark:text-zinc-400 mt-0.5" id="stat-4-sub">82% passive ICs</div>
+              </div>
+              <svg class="w-14 h-8 shrink-0" viewBox="0 0 60 28" fill="none">
+                <path class="sparkline-path" d="M2 24 L14 21 L26 22 L38 12 L48 14 L58 4" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. MODULE_01 :: INTERACTIVE LEVERAGE (EQUAL SPLIT: 4 LEADER / 4 ENG)  -->
+    <!-- ===================================================================== -->
+    <section id="interactive-leverage" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 border-t border-slate-200/80 dark:border-borderDark/80">
+      <div class="max-w-6xl mx-auto">
+
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div>
+            <div class="font-mono text-xs text-emeraldDeep dark:text-emeraldSignal uppercase tracking-widest mb-2 font-semibold">
+              // MODULE_01 :: INTERACTIVE_LEVERAGE_SUITE
+            </div>
+            <h2 id="module-title" class="text-2xl sm:text-4xl font-bold tracking-tight text-slate-950 dark:text-white">
+              Hiring Leader Ledgers &amp; Diagnostics
+            </h2>
+            <p id="module-subtitle" class="text-slate-600 dark:text-zinc-400 mt-2 max-w-2xl text-sm sm:text-base">
+              4 live interactive models for Founders &amp; VPEs. Copy any ledger summary straight into Slack or an email to your CFO.
+            </p>
+          </div>
+          <div class="inline-flex items-center gap-2 self-start md:self-auto px-3 py-1.5 rounded-md border border-slate-200 dark:border-borderDark bg-white dark:bg-surfaceDark font-mono text-xs text-slate-500 dark:text-zinc-400 shadow-sm">
+            <span>ACTIVE MODE:</span>
+            <span id="module-mode-badge" class="text-emeraldDeep dark:text-emeraldSignal font-semibold">HIRING_LEADERS [4 TOOLS]</span>
+          </div>
+        </div>
+
+        <!-- =============================================================== -->
+        <!-- MODE A: HIRING LEADERS (4 TABBED INTERACTIVE LEDGERS)           -->
+        <!-- =============================================================== -->
+        <div id="widget-leaders" class="fade-swap space-y-6">
+          <div class="inline-flex flex-wrap gap-1.5 p-1.5 rounded-xl bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-sm">
+            <button type="button" id="leader-tab-savings" onclick="setLeaderSubTab('savings')" class="px-3.5 py-2 rounded-lg font-mono text-xs font-semibold transition-all cursor-pointer bg-emeraldDeep dark:bg-emeraldSignal text-white dark:text-obsidian">
+              [01] 19% vs. 25% Savings
+            </button>
+            <button type="button" id="leader-tab-blast" onclick="setLeaderSubTab('blast')" class="px-3.5 py-2 rounded-lg font-mono text-xs font-semibold transition-all cursor-pointer text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-white">
+              [02] Bad-Hire Blast Radius
+            </button>
+            <button type="button" id="leader-tab-grader" onclick="setLeaderSubTab('grader')" class="px-3.5 py-2 rounded-lg font-mono text-xs font-semibold transition-all cursor-pointer text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-white">
+              [03] Interview Loop Grader
+            </button>
+            <button type="button" id="leader-tab-diagnostic" onclick="setLeaderSubTab('diagnostic')" class="px-3.5 py-2 rounded-lg font-mono text-xs font-semibold transition-all cursor-pointer text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-white">
+              [04] Open-Seat Burn
+            </button>
+          </div>
+
+          <!-- LEADER TAB 1: 19% vs. 25% AGENCY SAVINGS -->
+          <div id="leader-panel-savings" class="fade-swap grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <div class="lg:col-span-5 cipher-card rounded-xl p-6 bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none flex flex-col justify-between space-y-6">
+              <div class="space-y-6">
+                <div class="flex items-center justify-between border-b border-slate-200 dark:border-borderDark pb-3">
+                  <span class="font-mono text-xs font-semibold text-slate-900 dark:text-white tracking-wider">FEE_&_VELOCITY_INPUTS</span>
+                  <span class="font-mono text-[11px] text-emeraldDeep dark:text-emeraldSignal font-semibold">19% VS 25%</span>
+                </div>
+
+                <div>
+                  <div class="flex items-center justify-between mb-2">
+                    <label for="sav-base-slider" class="font-mono text-xs text-slate-600 dark:text-zinc-400 uppercase tracking-wider">01. Avg Base Salary / Hire</label>
+                    <span id="sav-base-val" class="font-mono text-sm font-bold text-emeraldDeep dark:text-emeraldSignal">$280,000</span>
+                  </div>
+                  <input type="range" id="sav-base-slider" min="100000" max="550000" step="5000" value="280000" class="cipher-slider" />
+                  <div class="flex justify-between font-mono text-[10px] text-slate-500 mt-1">
+                    <span>$100k</span><span>$325k</span><span>$550k</span>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="flex items-center justify-between mb-2">
+                    <label for="sav-hires-slider" class="font-mono text-xs text-slate-600 dark:text-zinc-400 uppercase tracking-wider">02. Planned Staff+ Hires (12 Mos)</label>
+                    <span id="sav-hires-val" class="font-mono text-sm font-bold text-teal-700 dark:text-teal-400">3 Hires</span>
+                  </div>
+                  <input type="range" id="sav-hires-slider" min="1" max="10" step="1" value="3" class="cipher-slider" />
+                  <div class="flex justify-between font-mono text-[10px] text-slate-500 mt-1">
+                    <span>1 Hire</span><span>5 Hires</span><span>10 Hires</span>
+                  </div>
+                </div>
+
+                <div class="p-4 rounded-lg bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark space-y-2">
+                  <div class="flex items-center justify-between text-xs font-mono">
+                    <span class="text-slate-600 dark:text-zinc-400">Standard Agency:</span>
+                    <span class="text-amber-600 dark:text-amberWarn font-semibold">25.0% of Base</span>
+                  </div>
+                  <div class="flex items-center justify-between text-xs font-mono">
+                    <span class="text-slate-600 dark:text-zinc-400">TalentCipher Direct:</span>
+                    <span class="text-emeraldDeep dark:text-emeraldSignal font-semibold">19.0% of Base</span>
+                  </div>
+                  <div class="flex items-center justify-between text-xs font-mono pt-2 border-t border-slate-200 dark:border-borderDark">
+                    <span class="text-slate-600 dark:text-zinc-400">Direct Fee Reduction:</span>
+                    <span class="text-slate-950 dark:text-white font-bold">24.0% Lower Fee</span>
+                  </div>
+                </div>
+              </div>
+              <div class="pt-4 border-t border-slate-200 dark:border-borderDark flex items-center justify-between font-mono text-[11px] text-slate-500">
+                <span>STEP: $5,000 INCREMENTS</span><span>ENG RATE: $175/HR</span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 cipher-card rounded-xl p-6 sm:p-7 bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none flex flex-col justify-between">
+              <div class="space-y-5">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 dark:border-borderDark pb-3">
+                  <div class="flex items-center gap-2 font-mono text-xs">
+                    <span class="inline-block w-2 h-2 rounded-full bg-emeraldDeep dark:bg-emeraldSignal"></span>
+                    <span class="text-emeraldDeep dark:text-emeraldSignal font-semibold">AGENCY_SAVINGS_LEDGER // LIVE</span>
+                  </div>
+                  <button type="button" onclick="copyLedgerSummary('savings', this)" class="px-2.5 py-1 rounded border border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian font-mono text-[11px] text-slate-700 dark:text-zinc-300 hover:border-emeraldDeep hover:text-emeraldDeep dark:hover:text-emeraldSignal transition-colors cursor-pointer">
+                    📋 Copy Ledger Summary
+                  </button>
+                </div>
+
+                <div class="p-5 rounded-xl bg-emerald-50/60 dark:bg-obsidian/80 border border-emerald-200 dark:border-emeraldSignal/30 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                  <div>
+                    <div class="font-mono text-[11px] text-slate-600 dark:text-zinc-400 uppercase tracking-wider mb-1">Direct Recruiting Fee Saved (19% vs. 25%)</div>
+                    <div id="sav-direct-fee" class="font-mono text-3xl sm:text-4xl font-bold text-emeraldDeep dark:text-emeraldSignal tracking-tight">$50,400</div>
+                  </div>
+                  <div class="text-left sm:text-right">
+                    <div class="font-mono text-[11px] text-teal-700 dark:text-teal-400 uppercase font-semibold">Total Economic Advantage</div>
+                    <div id="sav-total-impact" class="font-mono text-lg font-bold text-slate-950 dark:text-white mt-0.5">$74,550</div>
+                    <div class="text-[11px] text-slate-500 dark:text-zinc-400">Fee + Eng Time Saved</div>
+                  </div>
+                </div>
+
+                <div class="p-4 sm:p-5 rounded-xl bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark space-y-4">
+                  <div>
+                    <div class="flex justify-between font-mono text-xs mb-1.5">
+                      <span class="text-slate-700 dark:text-zinc-300 font-medium">Standard Agency (25%)</span>
+                      <span id="sav-agency-cost" class="font-bold text-amber-600 dark:text-amberWarn">$210,000</span>
+                    </div>
+                    <div class="w-full h-3.5 rounded-full bg-slate-200 dark:bg-zinc-800 overflow-hidden">
+                      <div id="bar-agency-fee" class="spring-bar h-full rounded-full bg-amber-500" style="width: 100%"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between font-mono text-xs mb-1.5">
+                      <span class="text-slate-900 dark:text-white font-semibold">TalentCipher (19% Flat)</span>
+                      <span id="sav-tc-cost" class="font-bold text-emeraldDeep dark:text-emeraldSignal">$159,600</span>
+                    </div>
+                    <div class="w-full h-3.5 rounded-full bg-slate-200 dark:bg-zinc-800 overflow-hidden">
+                      <div id="bar-tc-fee" class="spring-bar h-full rounded-full bg-emeraldDeep dark:bg-emeraldSignal" style="width: 76%"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                  <div class="p-3.5 rounded-lg bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark">
+                    <div class="font-mono text-[11px] text-slate-500 dark:text-zinc-400 uppercase">Eng Hours Saved</div>
+                    <div id="sav-eng-hrs" class="font-mono text-xl font-bold text-teal-700 dark:text-teal-400 mt-0.5">138 hrs</div>
+                  </div>
+                  <div class="p-3.5 rounded-lg bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark">
+                    <div class="font-mono text-[11px] text-slate-500 dark:text-zinc-400 uppercase">Faster Delivery</div>
+                    <div id="sav-days-saved" class="font-mono text-xl font-bold text-slate-900 dark:text-white mt-0.5">162 seat-days</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-6 pt-4 border-t border-slate-200 dark:border-borderDark flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <span class="font-mono text-xs text-slate-500 dark:text-zinc-400">Lock in 19% flat terms with a 90-day replacement guarantee.</span>
+                <button type="button" onclick="openIntakeModal('leaders')" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md bg-emeraldDeep dark:bg-emeraldSignal text-white dark:text-obsidian font-mono text-xs font-bold hover:bg-emerald-700 transition-colors cursor-pointer">
+                  Lock 19% Calibration →
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- LEADER TAB 2: BAD_HIRE_BLAST_RADIUS // LIVE -->
+          <div id="leader-panel-blast" class="hidden fade-swap grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <div class="lg:col-span-5 cipher-card rounded-xl p-6 bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none flex flex-col justify-between space-y-6">
+              <div class="space-y-6">
+                <div class="flex items-center justify-between border-b border-slate-200 dark:border-borderDark pb-3">
+                  <span class="font-mono text-xs font-semibold text-slate-900 dark:text-white tracking-wider">MIS_HIRE_PARAMETERS</span>
+                  <span class="font-mono text-[11px] text-amber-600 dark:text-amberWarn font-semibold">RISK_MODEL</span>
+                </div>
+
+                <div>
+                  <label class="block font-mono text-xs text-slate-600 dark:text-zinc-400 uppercase tracking-wider mb-2.5">01. Role Level</label>
+                  <div class="grid grid-cols-3 gap-2">
+                    <button type="button" data-blast-level="l6" class="blast-level-btn px-2.5 py-2.5 rounded-lg border font-mono text-xs transition-all cursor-pointer border-emeraldDeep dark:border-emeraldSignal bg-emerald-50 dark:bg-emeraldSignal/10 text-slate-900 dark:text-white font-semibold">Staff (L6)</button>
+                    <button type="button" data-blast-level="l7" class="blast-level-btn px-2.5 py-2.5 rounded-lg border font-mono text-xs transition-all cursor-pointer border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/60 text-slate-600 dark:text-zinc-400">Sr. Staff (L7)</button>
+                    <button type="button" data-blast-level="l8" class="blast-level-btn px-2.5 py-2.5 rounded-lg border font-mono text-xs transition-all cursor-pointer border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/60 text-slate-600 dark:text-zinc-400">Principal (L8)</button>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="flex items-center justify-between mb-2">
+                    <label for="blast-months-slider" class="font-mono text-xs text-slate-600 dark:text-zinc-400 uppercase tracking-wider">02. Months Before Exit</label>
+                    <span id="blast-months-val" class="font-mono text-sm font-bold text-amber-600 dark:text-amberWarn">6 Months</span>
+                  </div>
+                  <input type="range" id="blast-months-slider" min="2" max="14" step="1" value="6" class="cipher-slider" />
+                  <div class="flex justify-between font-mono text-[10px] text-slate-500 mt-1">
+                    <span>2 Mos</span><span>8 Mos</span><span>14 Mos</span>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="flex items-center justify-between mb-2">
+                    <label for="blast-team-slider" class="font-mono text-xs text-slate-600 dark:text-zinc-400 uppercase tracking-wider">03. Pod / Team Size Impacted</label>
+                    <span id="blast-team-val" class="font-mono text-sm font-bold text-teal-700 dark:text-teal-400">6 Engineers</span>
+                  </div>
+                  <input type="range" id="blast-team-slider" min="2" max="15" step="1" value="6" class="cipher-slider" />
+                  <div class="flex justify-between font-mono text-[10px] text-slate-500 mt-1">
+                    <span>2 Eng</span><span>8 Eng</span><span>15 Eng</span>
+                  </div>
+                </div>
+              </div>
+              <div class="pt-4 border-t border-slate-200 dark:border-borderDark flex items-center justify-between font-mono text-[11px] text-slate-500">
+                <span>TC 18-MO RETENTION: 96.8%</span><span>MARKET AVG: 74%</span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 cipher-card rounded-xl p-6 sm:p-7 bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none flex flex-col justify-between">
+              <div class="space-y-5">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 dark:border-borderDark pb-3">
+                  <div class="flex items-center gap-2 font-mono text-xs">
+                    <span class="inline-block w-2 h-2 rounded-full bg-amber-500"></span>
+                    <span class="text-amber-700 dark:text-amberWarn font-semibold">BAD_HIRE_BLAST_RADIUS // LIVE</span>
+                  </div>
+                  <button type="button" onclick="copyLedgerSummary('blast', this)" class="px-2.5 py-1 rounded border border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian font-mono text-[11px] text-slate-700 dark:text-zinc-300 hover:border-emeraldDeep hover:text-emeraldDeep dark:hover:text-emeraldSignal transition-colors cursor-pointer">
+                    📋 Copy Ledger Summary
+                  </button>
+                </div>
+
+                <div class="p-5 rounded-xl bg-amber-50/70 dark:bg-amberWarn/[0.07] border border-amber-200 dark:border-amberWarn/35 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                  <div>
+                    <div class="font-mono text-[11px] text-amber-800 dark:text-amberWarn uppercase tracking-wider mb-1 font-semibold">Total Sunk Mis-Hire Blast Radius</div>
+                    <div id="blast-total-cost" class="font-mono text-3xl sm:text-4xl font-bold text-amber-700 dark:text-amberWarn tracking-tight">$418,500</div>
+                  </div>
+                  <div class="text-left sm:text-right">
+                    <div class="font-mono text-[11px] text-emeraldDeep dark:text-emeraldSignal uppercase font-semibold">TalentCipher Retention</div>
+                    <div class="font-mono text-lg font-bold text-slate-950 dark:text-white mt-0.5">96.8% @ 18 Mos</div>
+                    <div class="text-[11px] text-slate-500 dark:text-zinc-400">8.1x lower attrition risk</div>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                  <div class="p-3.5 rounded-lg bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark">
+                    <div class="font-mono text-[10px] text-slate-500 dark:text-zinc-400 uppercase">Sunk Comp + Sev</div>
+                    <div id="blast-comp" class="font-mono text-base font-bold text-slate-900 dark:text-white mt-1">$186,000</div>
+                  </div>
+                  <div class="p-3.5 rounded-lg bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark">
+                    <div class="font-mono text-[10px] text-slate-500 dark:text-zinc-400 uppercase">Lost Agency Fee</div>
+                    <div id="blast-fee" class="font-mono text-base font-bold text-amber-600 dark:text-amberWarn mt-1">$67,500</div>
+                  </div>
+                  <div class="p-3.5 rounded-lg bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark">
+                    <div class="font-mono text-[10px] text-slate-500 dark:text-zinc-400 uppercase">Team Drag Tax</div>
+                    <div id="blast-drag" class="font-mono text-base font-bold text-teal-700 dark:text-teal-400 mt-1">$75,000</div>
+                  </div>
+                  <div class="p-3.5 rounded-lg bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark">
+                    <div class="font-mono text-[10px] text-slate-500 dark:text-zinc-400 uppercase">Roadmap Slip</div>
+                    <div id="blast-slip" class="font-mono text-base font-bold text-slate-900 dark:text-white mt-1">$90,000</div>
+                  </div>
+                </div>
+
+                <div class="p-4 rounded-lg bg-emerald-50/70 dark:bg-emeraldSignal/[0.08] border border-emerald-200 dark:border-emeraldSignal/30">
+                  <div class="font-mono text-[11px] text-emerald-700 dark:text-emeraldSignal uppercase tracking-wider mb-1 font-semibold">RETENTION BENCHMARK</div>
+                  <p class="text-sm text-slate-800 dark:text-zinc-200 leading-relaxed">
+                    Mis-hiring a Staff+ IC doesn't just cost their salary—it stalls the entire pod and resets your hiring clock by 6+ months. Pre-calibrated technical vetting eliminates 90%+ of scope-mismatch exits.
+                  </p>
+                </div>
+              </div>
+
+              <div class="mt-6 pt-4 border-t border-slate-200 dark:border-borderDark flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <span class="font-mono text-xs text-slate-500 dark:text-zinc-400">De-risk your next critical Staff+ hire.</span>
+                <button type="button" onclick="openIntakeModal('leaders')" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md bg-emeraldDeep dark:bg-emeraldSignal text-white dark:text-obsidian font-mono text-xs font-bold hover:bg-emerald-700 transition-colors cursor-pointer">
+                  Request Vetted Slate →
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- LEADER TAB 3: INTERVIEW_LOOP_GRADER // LIVE -->
+          <div id="leader-panel-grader" class="hidden fade-swap grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <div class="lg:col-span-5 cipher-card rounded-xl p-6 bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none flex flex-col justify-between space-y-5">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between border-b border-slate-200 dark:border-borderDark pb-3">
+                  <span class="font-mono text-xs font-semibold text-slate-900 dark:text-white tracking-wider">CURRENT_LOOP_HABITS</span>
+                  <span class="font-mono text-[11px] text-emeraldDeep dark:text-emeraldSignal">TOGGLE_ALL_THAT_APPLY</span>
+                </div>
+
+                <div class="space-y-2.5">
+                  <label class="flex items-center justify-between p-3 rounded-lg border border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/70 cursor-pointer hover:border-emeraldDeep transition-colors">
+                    <span class="text-xs sm:text-sm font-medium text-slate-800 dark:text-zinc-200">Uses timed LeetCode / algorithm trivia</span>
+                    <input type="checkbox" class="grader-toggle w-4 h-4 accent-emerald-600 cursor-pointer" data-penalty="24" data-hrs="18" data-fix="Replace timed LeetCode with a 60-min live debugging & system tradeoff session." checked />
+                  </label>
+                  <label class="flex items-center justify-between p-3 rounded-lg border border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/70 cursor-pointer hover:border-emeraldDeep transition-colors">
+                    <span class="text-xs sm:text-sm font-medium text-slate-800 dark:text-zinc-200">5+ interview rounds before offer</span>
+                    <input type="checkbox" class="grader-toggle w-4 h-4 accent-emerald-600 cursor-pointer" data-penalty="19" data-hrs="24" data-fix="Compress to 3 high-signal stages: CTO Scope, Architecture Deep-Dive, Team Panel." checked />
+                  </label>
+                  <label class="flex items-center justify-between p-3 rounded-lg border border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/70 cursor-pointer hover:border-emeraldDeep transition-colors">
+                    <span class="text-xs sm:text-sm font-medium text-slate-800 dark:text-zinc-200">Hides comp &amp; equity bands until offer</span>
+                    <input type="checkbox" class="grader-toggle w-4 h-4 accent-emerald-600 cursor-pointer" data-penalty="22" data-hrs="16" data-fix="Share Base, Equity %, and 409A/preferred spread on call #1." checked />
+                  </label>
+                  <label class="flex items-center justify-between p-3 rounded-lg border border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/70 cursor-pointer hover:border-emeraldDeep transition-colors">
+                    <span class="text-xs sm:text-sm font-medium text-slate-800 dark:text-zinc-200">Unpaid take-home assignment (&gt;4 hrs)</span>
+                    <input type="checkbox" class="grader-toggle w-4 h-4 accent-emerald-600 cursor-pointer" data-penalty="21" data-hrs="12" data-fix="Kill unpaid homework; do a paid 2-hour working session or portfolio code walkthrough." />
+                  </label>
+                  <label class="flex items-center justify-between p-3 rounded-lg border border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/70 cursor-pointer hover:border-emeraldDeep transition-colors">
+                    <span class="text-xs sm:text-sm font-medium text-slate-800 dark:text-zinc-200">No direct Founder/VPE call in stage 1</span>
+                    <input type="checkbox" class="grader-toggle w-4 h-4 accent-emerald-600 cursor-pointer" data-penalty="14" data-hrs="10" data-fix="Put the hiring exec in stage 1 to sell the architectural mandate early." />
+                  </label>
+                </div>
+              </div>
+              <div class="pt-3 border-t border-slate-200 dark:border-borderDark font-mono text-[11px] text-slate-500">
+                BENCHMARK: 2026 STAFF+ CANDIDATE SURVEY (N=420)
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 cipher-card rounded-xl p-6 sm:p-7 bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none flex flex-col justify-between">
+              <div class="space-y-5">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 dark:border-borderDark pb-3">
+                  <div class="flex items-center gap-2 font-mono text-xs">
+                    <span class="inline-block w-2 h-2 rounded-full bg-emeraldDeep dark:bg-emeraldSignal"></span>
+                    <span class="text-emeraldDeep dark:text-emeraldSignal font-semibold">INTERVIEW_LOOP_GRADER // LIVE</span>
+                  </div>
+                  <button type="button" onclick="copyLedgerSummary('grader', this)" class="px-2.5 py-1 rounded border border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian font-mono text-[11px] text-slate-700 dark:text-zinc-300 hover:border-emeraldDeep hover:text-emeraldDeep dark:hover:text-emeraldSignal transition-colors cursor-pointer">
+                    📋 Copy Ledger Summary
+                  </button>
+                </div>
+
+                <!-- Live Drop-Off Gauge -->
+                <div class="p-5 rounded-xl bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark space-y-3">
+                  <div class="flex items-end justify-between">
+                    <div>
+                      <div class="font-mono text-[11px] text-slate-500 dark:text-zinc-400 uppercase">Predicted Staff+ Drop-Off Probability</div>
+                      <div id="grader-dropoff-pct" class="font-mono text-3xl sm:text-4xl font-bold text-amber-600 dark:text-amberWarn">73%</div>
+                    </div>
+                    <div class="text-right">
+                      <div class="font-mono text-[11px] text-slate-500 dark:text-zinc-400 uppercase">Wasted Eng Hours / Hire</div>
+                      <div id="grader-wasted-hrs" class="font-mono text-xl font-bold text-slate-900 dark:text-white">58 hrs</div>
+                    </div>
+                  </div>
+                  <div class="w-full h-3.5 rounded-full bg-slate-200 dark:bg-zinc-800 overflow-hidden">
+                    <div id="grader-bar" class="spring-bar h-full rounded-full bg-amber-500" style="width: 73%"></div>
+                  </div>
+                </div>
+
+                <!-- Rewritten Loop Blueprint -->
+                <div class="p-4 rounded-xl bg-emerald-50/60 dark:bg-emeraldSignal/[0.07] border border-emerald-200 dark:border-emeraldSignal/30 space-y-2.5">
+                  <div class="font-mono text-[11px] text-emerald-700 dark:text-emeraldSignal uppercase tracking-wider font-semibold">REWRITTEN LOOP BLUEPRINT</div>
+                  <ul id="grader-blueprint-list" class="space-y-1.5 text-sm text-slate-800 dark:text-zinc-200 list-disc pl-5"></ul>
+                </div>
+              </div>
+
+              <div class="mt-6 pt-4 border-t border-slate-200 dark:border-borderDark flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <span class="font-mono text-xs text-slate-500 dark:text-zinc-400">Want us to audit your live rubric for free?</span>
+                <button type="button" onclick="openIntakeModal('leaders')" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md bg-emeraldDeep dark:bg-emeraldSignal text-white dark:text-obsidian font-mono text-xs font-bold hover:bg-emerald-700 transition-colors cursor-pointer">
+                  Fix My Interview Loop →
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- LEADER TAB 4: OPEN-SEAT BURN DIAGNOSTIC -->
+          <div id="leader-panel-diagnostic" class="hidden fade-swap grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <div class="lg:col-span-5 cipher-card rounded-xl p-6 bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none flex flex-col justify-between space-y-6">
+              <div class="space-y-6">
+                <div class="flex items-center justify-between border-b border-slate-200 dark:border-borderDark pb-3">
+                  <span class="font-mono text-xs font-semibold text-slate-900 dark:text-white tracking-wider">OPEN_SEAT_PARAMETERS</span>
+                  <span class="font-mono text-[11px] text-emeraldDeep dark:text-emeraldSignal">LIVE_COMPUTE</span>
+                </div>
+
+                <div>
+                  <label class="block font-mono text-xs text-slate-500 dark:text-zinc-400 uppercase tracking-wider mb-2.5">01. Target Role</label>
+                  <div class="grid grid-cols-1 gap-2">
+                    <button type="button" data-group="role" data-value="ai" class="calc-btn leader-btn text-left px-3.5 py-2.5 rounded-lg border font-mono text-xs sm:text-sm transition-all cursor-pointer border-emeraldDeep dark:border-emeraldSignal bg-emerald-50 dark:bg-emeraldSignal/10 text-slate-900 dark:text-white font-semibold">Founding AI Engineer</button>
+                    <button type="button" data-group="role" data-value="infra" class="calc-btn leader-btn text-left px-3.5 py-2.5 rounded-lg border font-mono text-xs sm:text-sm transition-all cursor-pointer border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/60 text-slate-600 dark:text-zinc-400">Staff Distributed Systems</button>
+                    <button type="button" data-group="role" data-value="security" class="calc-btn leader-btn text-left px-3.5 py-2.5 rounded-lg border font-mono text-xs sm:text-sm transition-all cursor-pointer border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/60 text-slate-600 dark:text-zinc-400">Principal Security Architect</button>
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block font-mono text-xs text-slate-500 dark:text-zinc-400 uppercase tracking-wider mb-2.5">02. Company Stage</label>
+                  <div class="grid grid-cols-3 gap-2">
+                    <button type="button" data-group="stage" data-value="seed" class="calc-btn leader-btn px-2.5 py-2.5 rounded-lg border font-mono text-xs transition-all cursor-pointer border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/60 text-slate-600 dark:text-zinc-400">Seed / A</button>
+                    <button type="button" data-group="stage" data-value="seriesbc" class="calc-btn leader-btn px-2.5 py-2.5 rounded-lg border font-mono text-xs transition-all cursor-pointer border-emeraldDeep dark:border-emeraldSignal bg-emerald-50 dark:bg-emeraldSignal/10 text-slate-900 dark:text-white font-semibold">Series B / C</button>
+                    <button type="button" data-group="stage" data-value="public" class="calc-btn leader-btn px-2.5 py-2.5 rounded-lg border font-mono text-xs transition-all cursor-pointer border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/60 text-slate-600 dark:text-zinc-400">Public</button>
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block font-mono text-xs text-slate-500 dark:text-zinc-400 uppercase tracking-wider mb-2.5">03. Current Bottleneck</label>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    <button type="button" data-group="bottleneck" data-value="open90" class="calc-btn leader-btn text-left px-3 py-2.5 rounded-lg border font-mono text-xs transition-all cursor-pointer border-emeraldDeep dark:border-emeraldSignal bg-emerald-50 dark:bg-emeraldSignal/10 text-slate-900 dark:text-white font-semibold">90+ days open</button>
+                    <button type="button" data-group="bottleneck" data-value="closing" class="calc-btn leader-btn text-left px-3 py-2.5 rounded-lg border font-mono text-xs transition-all cursor-pointer border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/60 text-slate-600 dark:text-zinc-400">Failing closing stage</button>
+                    <button type="button" data-group="bottleneck" data-value="onsite" class="calc-btn leader-btn text-left px-3 py-2.5 rounded-lg border font-mono text-xs transition-all cursor-pointer border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/60 text-slate-600 dark:text-zinc-400">High onsite rejection</button>
+                    <button type="button" data-group="bottleneck" data-value="spam" class="calc-btn leader-btn text-left px-3 py-2.5 rounded-lg border font-mono text-xs transition-all cursor-pointer border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/60 text-slate-600 dark:text-zinc-400">Low-signal agency spam</button>
+                  </div>
+                </div>
+              </div>
+              <div class="pt-4 border-t border-slate-200 dark:border-borderDark flex items-center justify-between font-mono text-[11px] text-slate-500">
+                <span>MODEL: TC_BURN_V4.2</span><span>CALIBRATED: Q4 2026</span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 cipher-card rounded-xl p-6 sm:p-7 bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none flex flex-col justify-between">
+              <div class="space-y-5">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 dark:border-borderDark pb-3">
+                  <div class="flex items-center gap-2 font-mono text-xs">
+                    <span class="inline-block w-2 h-2 rounded-full bg-amber-500"></span>
+                    <span class="text-amber-700 dark:text-amberWarn font-semibold">DIAGNOSTIC_REPORT // LIVE</span>
+                  </div>
+                  <button type="button" onclick="copyLedgerSummary('diagnostic', this)" class="px-2.5 py-1 rounded border border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian font-mono text-[11px] text-slate-700 dark:text-zinc-300 hover:border-emeraldDeep hover:text-emeraldDeep dark:hover:text-emeraldSignal transition-colors cursor-pointer">
+                    📋 Copy Ledger Summary
+                  </button>
+                </div>
+
+                <div class="p-4 sm:p-5 rounded-lg border border-amber-200 dark:border-amberWarn/35 bg-amber-50/70 dark:bg-amberWarn/[0.06]">
+                  <div class="font-mono text-[11px] uppercase tracking-wider text-amber-700 dark:text-amberWarn mb-1.5 font-semibold">EXPOSED BROKEN HIRING MYTH</div>
+                  <h3 id="leader-myth-title" class="text-lg sm:text-xl font-bold text-slate-950 dark:text-white mb-2"></h3>
+                  <p id="leader-myth-body" class="text-sm text-slate-600 dark:text-zinc-300 leading-relaxed"></p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                  <div class="p-4 rounded-lg bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark">
+                    <div class="font-mono text-[11px] text-slate-500 dark:text-zinc-400 uppercase mb-1">Est. Monthly Burn</div>
+                    <div id="leader-monthly-burn" class="font-mono text-2xl font-bold text-amber-600 dark:text-amberWarn">$58,400</div>
+                  </div>
+                  <div class="p-4 rounded-lg bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark">
+                    <div class="font-mono text-[11px] text-slate-500 dark:text-zinc-400 uppercase mb-1">90-Day Seat Tax</div>
+                    <div id="leader-total-burn" class="font-mono text-2xl font-bold text-slate-900 dark:text-white">$175,200</div>
+                  </div>
+                  <div class="p-4 rounded-lg bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark">
+                    <div class="font-mono text-[11px] text-slate-500 dark:text-zinc-400 uppercase mb-1">Eng Hours Burned</div>
+                    <div id="leader-eng-hours" class="font-mono text-2xl font-bold text-teal-700 dark:text-teal-400">142 hrs</div>
+                  </div>
+                </div>
+
+                <div class="p-4 rounded-lg bg-emerald-50/70 dark:bg-emeraldSignal/[0.08] border border-emerald-200 dark:border-emeraldSignal/30">
+                  <div class="font-mono text-[11px] text-emerald-700 dark:text-emeraldSignal uppercase tracking-wider mb-1 font-semibold">SURGICAL FIX</div>
+                  <p id="leader-fix-body" class="text-sm text-slate-800 dark:text-zinc-100 leading-relaxed"></p>
+                </div>
+              </div>
+
+              <div class="mt-6 pt-4 border-t border-slate-200 dark:border-borderDark flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <span class="font-mono text-xs text-slate-500 dark:text-zinc-400">Want a 15-min req teardown before you burn another sprint?</span>
+                <button type="button" onclick="openIntakeModal('leaders')" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md bg-emeraldDeep dark:bg-emeraldSignal text-white dark:text-obsidian font-mono text-xs font-bold hover:bg-emerald-700 transition-colors cursor-pointer">
+                  Calibrate This Role →
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- =============================================================== -->
+        <!-- MODE B: STAFF+ ENGINEERS (4 TABBED INTERACTIVE LEDGERS)         -->
+        <!-- =============================================================== -->
+        <div id="widget-engineers" class="hidden fade-swap space-y-6">
+          <div class="inline-flex flex-wrap gap-1.5 p-1.5 rounded-xl bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-sm">
+            <button type="button" id="eng-tab-decryptor" onclick="setEngSubTab('decryptor')" class="px-3.5 py-2 rounded-lg font-mono text-xs font-semibold transition-all cursor-pointer bg-emeraldDeep dark:bg-emeraldSignal text-white dark:text-obsidian">
+              [01] 2026 Comp Bands
+            </button>
+            <button type="button" id="eng-tab-offer" onclick="setEngSubTab('offer')" class="px-3.5 py-2 rounded-lg font-mono text-xs font-semibold transition-all cursor-pointer text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-white">
+              [02] Offer Waterfall
+            </button>
+            <button type="button" id="eng-tab-dilution" onclick="setEngSubTab('dilution')" class="px-3.5 py-2 rounded-lg font-mono text-xs font-semibold transition-all cursor-pointer text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-white">
+              [03] Equity Dilution &amp; Tax
+            </button>
+            <button type="button" id="eng-tab-velocity" onclick="setEngSubTab('velocity')" class="px-3.5 py-2 rounded-lg font-mono text-xs font-semibold transition-all cursor-pointer text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-white">
+              [04] Time-to-Ship Velocity
+            </button>
+          </div>
+
+          <!-- ENGINEER TAB 1: COMP BAND DECRYPTOR -->
+          <div id="eng-panel-decryptor" class="fade-swap grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <div class="lg:col-span-5 cipher-card rounded-xl p-6 bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none flex flex-col justify-between space-y-6">
+              <div class="space-y-6">
+                <div class="flex items-center justify-between border-b border-slate-200 dark:border-borderDark pb-3">
+                  <span class="font-mono text-xs font-semibold text-slate-900 dark:text-white tracking-wider">CANDIDATE_PROFILE</span>
+                  <span class="font-mono text-[11px] text-emeraldDeep dark:text-emeraldSignal">2026_LIVE_BANDS</span>
+                </div>
+
+                <div>
+                  <label class="block font-mono text-xs text-slate-500 dark:text-zinc-400 uppercase tracking-wider mb-2.5">01. Technical Domain</label>
+                  <div class="grid grid-cols-3 gap-2">
+                    <button type="button" data-group="domain" data-value="aiml" class="calc-btn eng-btn px-2.5 py-2.5 rounded-lg border font-mono text-xs transition-all cursor-pointer border-emeraldDeep dark:border-emeraldSignal bg-emerald-50 dark:bg-emeraldSignal/10 text-slate-900 dark:text-white font-semibold">AI / ML</button>
+                    <button type="button" data-group="domain" data-value="infra" class="calc-btn eng-btn px-2.5 py-2.5 rounded-lg border font-mono text-xs transition-all cursor-pointer border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/60 text-slate-600 dark:text-zinc-400">Core Infra</button>
+                    <button type="button" data-group="domain" data-value="security" class="calc-btn eng-btn px-2.5 py-2.5 rounded-lg border font-mono text-xs transition-all cursor-pointer border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/60 text-slate-600 dark:text-zinc-400">Security</button>
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block font-mono text-xs text-slate-500 dark:text-zinc-400 uppercase tracking-wider mb-2.5">02. Target Level</label>
+                  <div class="grid grid-cols-1 gap-2">
+                    <button type="button" data-group="level" data-value="l6" class="calc-btn eng-btn text-left px-3.5 py-2.5 rounded-lg border font-mono text-xs sm:text-sm transition-all cursor-pointer border-emeraldDeep dark:border-emeraldSignal bg-emerald-50 dark:bg-emeraldSignal/10 text-slate-900 dark:text-white font-semibold">Staff Engineer (L6)</button>
+                    <button type="button" data-group="level" data-value="l7" class="calc-btn eng-btn text-left px-3.5 py-2.5 rounded-lg border font-mono text-xs sm:text-sm transition-all cursor-pointer border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/60 text-slate-600 dark:text-zinc-400">Senior Staff Engineer (L7)</button>
+                    <button type="button" data-group="level" data-value="l8" class="calc-btn eng-btn text-left px-3.5 py-2.5 rounded-lg border font-mono text-xs sm:text-sm transition-all cursor-pointer border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/60 text-slate-600 dark:text-zinc-400">Principal Engineer (L8)</button>
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block font-mono text-xs text-slate-500 dark:text-zinc-400 uppercase tracking-wider mb-2.5">03. Company Stage</label>
+                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                    <button type="button" data-group="engStage" data-value="ab" class="calc-btn eng-btn px-2.5 py-2.5 rounded-lg border font-mono text-xs transition-all cursor-pointer border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/60 text-slate-600 dark:text-zinc-400">Series A / B</button>
+                    <button type="button" data-group="engStage" data-value="preipo" class="calc-btn eng-btn px-2.5 py-2.5 rounded-lg border font-mono text-xs transition-all cursor-pointer border-emeraldDeep dark:border-emeraldSignal bg-emerald-50 dark:bg-emeraldSignal/10 text-slate-900 dark:text-white font-semibold">Late Pre-IPO</button>
+                    <button type="button" data-group="engStage" data-value="bigtech" class="calc-btn eng-btn px-2.5 py-2.5 rounded-lg border font-mono text-xs transition-all cursor-pointer border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/60 text-slate-600 dark:text-zinc-400">Public Big Tech</button>
+                  </div>
+                </div>
+              </div>
+              <div class="pt-4 border-t border-slate-200 dark:border-borderDark flex items-center justify-between font-mono text-[11px] text-slate-500">
+                <span>SOURCE: VERIFIED 2026 OFFERS</span><span>SF / NYC / REMOTE</span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 cipher-card rounded-xl p-6 sm:p-7 bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none flex flex-col justify-between">
+              <div class="space-y-5">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 dark:border-borderDark pb-3">
+                  <div class="flex items-center gap-2 font-mono text-xs">
+                    <span class="inline-block w-2 h-2 rounded-full bg-emeraldDeep dark:bg-emeraldSignal"></span>
+                    <span class="text-emeraldDeep dark:text-emeraldSignal font-semibold">COMP_BAND // DECRYPTED</span>
+                  </div>
+                  <button type="button" onclick="copyLedgerSummary('comp', this)" class="px-2.5 py-1 rounded border border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian font-mono text-[11px] text-slate-700 dark:text-zinc-300 hover:border-emeraldDeep hover:text-emeraldDeep dark:hover:text-emeraldSignal transition-colors cursor-pointer">
+                    📋 Copy Ledger Summary
+                  </button>
+                </div>
+
+                <div class="p-5 rounded-xl bg-emerald-50/60 dark:bg-obsidian/80 border border-emerald-200 dark:border-emeraldSignal/30 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                  <div>
+                    <div class="font-mono text-[11px] text-slate-600 dark:text-zinc-400 uppercase tracking-wider mb-1">Estimated Year-1 Total Comp (P50 – P90)</div>
+                    <div id="eng-tc-range" class="font-mono text-3xl sm:text-4xl font-bold text-emeraldDeep dark:text-emeraldSignal tracking-tight">$585k – $745k</div>
+                  </div>
+                  <div class="text-left sm:text-right">
+                    <div class="font-mono text-[11px] text-teal-700 dark:text-teal-400 uppercase font-semibold">Liquidity Profile</div>
+                    <div id="eng-liquidity-note" class="font-mono text-xs text-slate-900 dark:text-white mt-0.5">Annual tender / secondary access</div>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                  <div class="p-4 rounded-lg bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark">
+                    <div class="font-mono text-[11px] text-slate-500 dark:text-zinc-400 uppercase mb-1">Base Salary</div>
+                    <div id="eng-base" class="font-mono text-xl font-bold text-slate-900 dark:text-white">$265k – $305k</div>
+                  </div>
+                  <div class="p-4 rounded-lg bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark">
+                    <div class="font-mono text-[11px] text-slate-500 dark:text-zinc-400 uppercase mb-1">Annualized Equity</div>
+                    <div id="eng-equity" class="font-mono text-xl font-bold text-teal-700 dark:text-teal-400">$280k – $380k/yr</div>
+                  </div>
+                  <div class="p-4 rounded-lg bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark">
+                    <div class="font-mono text-[11px] text-slate-500 dark:text-zinc-400 uppercase mb-1">Sign-On Cash</div>
+                    <div id="eng-signon" class="font-mono text-xl font-bold text-emeraldDeep dark:text-emeraldSignal">$40k – $75k</div>
+                  </div>
+                </div>
+
+                <div class="space-y-2.5">
+                  <div class="p-3.5 rounded-lg bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark flex items-start gap-3">
+                    <span class="font-mono text-xs font-bold text-emeraldDeep dark:text-emeraldSignal mt-0.5">[01]</span>
+                    <p id="eng-lev-1" class="text-sm text-slate-700 dark:text-zinc-200 leading-relaxed"></p>
+                  </div>
+                  <div class="p-3.5 rounded-lg bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark flex items-start gap-3">
+                    <span class="font-mono text-xs font-bold text-teal-700 dark:text-teal-400 mt-0.5">[02]</span>
+                    <p id="eng-lev-2" class="text-sm text-slate-700 dark:text-zinc-200 leading-relaxed"></p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-6 pt-4 border-t border-slate-200 dark:border-borderDark flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <span class="font-mono text-xs text-slate-500 dark:text-zinc-400">Evaluating an offer or quietly exploring?</span>
+                <button type="button" onclick="openIntakeModal('engineers')" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md bg-emeraldDeep dark:bg-emeraldSignal text-white dark:text-obsidian font-mono text-xs font-bold hover:bg-emerald-700 transition-colors cursor-pointer">
+                  Join the Confidential Brief →
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ENGINEER TAB 2: COMPETING OFFER WATERFALL -->
+          <div id="eng-panel-offer" class="hidden fade-swap grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <div class="lg:col-span-5 cipher-card rounded-xl p-6 bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none space-y-5">
+              <div class="flex items-center justify-between border-b border-slate-200 dark:border-borderDark pb-3">
+                <span class="font-mono text-xs font-semibold text-slate-900 dark:text-white tracking-wider">OFFER_INPUTS (4-YR MODEL)</span>
+                <span class="font-mono text-[11px] text-teal-700 dark:text-teal-400">WATERFALL_V2</span>
+              </div>
+
+              <div class="p-4 rounded-lg bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark space-y-3">
+                <div class="font-mono text-xs font-semibold text-teal-700 dark:text-teal-400">OFFER A // PUBLIC BIG TECH (LIQUID RSU)</div>
+                <div class="grid grid-cols-3 gap-2">
+                  <div>
+                    <label class="block font-mono text-[10px] text-slate-500 dark:text-zinc-400 mb-1">Base ($k)</label>
+                    <input type="number" id="offA-base" value="285" min="100" max="700" step="5" class="offer-input w-full px-2.5 py-1.5 rounded bg-white dark:bg-surfaceDark border border-slate-300 dark:border-borderDark font-mono text-xs text-slate-900 dark:text-white" />
+                  </div>
+                  <div>
+                    <label class="block font-mono text-[10px] text-slate-500 dark:text-zinc-400 mb-1">4-Yr RSU ($k)</label>
+                    <input type="number" id="offA-eq" value="1100" min="0" max="5000" step="25" class="offer-input w-full px-2.5 py-1.5 rounded bg-white dark:bg-surfaceDark border border-slate-300 dark:border-borderDark font-mono text-xs text-slate-900 dark:text-white" />
+                  </div>
+                  <div>
+                    <label class="block font-mono text-[10px] text-slate-500 dark:text-zinc-400 mb-1">Sign-On ($k)</label>
+                    <input type="number" id="offA-sign" value="80" min="0" max="500" step="5" class="offer-input w-full px-2.5 py-1.5 rounded bg-white dark:bg-surfaceDark border border-slate-300 dark:border-borderDark font-mono text-xs text-slate-900 dark:text-white" />
+                  </div>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-lg bg-emerald-50/50 dark:bg-obsidian/70 border border-emerald-200 dark:border-emeraldSignal/35 space-y-3">
+                <div class="font-mono text-xs font-semibold text-emeraldDeep dark:text-emeraldSignal">OFFER B // SERIES B/C STARTUP (OPTIONS)</div>
+                <div class="grid grid-cols-3 gap-2">
+                  <div>
+                    <label class="block font-mono text-[10px] text-slate-500 dark:text-zinc-400 mb-1">Base ($k)</label>
+                    <input type="number" id="offB-base" value="265" min="100" max="700" step="5" class="offer-input w-full px-2.5 py-1.5 rounded bg-white dark:bg-surfaceDark border border-slate-300 dark:border-borderDark font-mono text-xs text-slate-900 dark:text-white" />
+                  </div>
+                  <div>
+                    <label class="block font-mono text-[10px] text-slate-500 dark:text-zinc-400 mb-1">4-Yr Paper ($k)</label>
+                    <input type="number" id="offB-eq" value="1400" min="0" max="8000" step="25" class="offer-input w-full px-2.5 py-1.5 rounded bg-white dark:bg-surfaceDark border border-slate-300 dark:border-borderDark font-mono text-xs text-slate-900 dark:text-white" />
+                  </div>
+                  <div>
+                    <label class="block font-mono text-[10px] text-slate-500 dark:text-zinc-400 mb-1">Sign-On ($k)</label>
+                    <input type="number" id="offB-sign" value="40" min="0" max="500" step="5" class="offer-input w-full px-2.5 py-1.5 rounded bg-white dark:bg-surfaceDark border border-slate-300 dark:border-borderDark font-mono text-xs text-slate-900 dark:text-white" />
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <label class="block font-mono text-xs text-slate-500 dark:text-zinc-400 uppercase tracking-wider mb-2">Startup Exit / Dilution Scenario</label>
+                <div class="grid grid-cols-3 gap-2">
+                  <button type="button" data-scenario="bear" class="scenario-btn px-2 py-2 rounded-lg border font-mono text-xs transition-all cursor-pointer border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/60 text-slate-600 dark:text-zinc-400">Bear (0.35x)</button>
+                  <button type="button" data-scenario="base" class="scenario-btn px-2 py-2 rounded-lg border font-mono text-xs transition-all cursor-pointer border-emeraldDeep dark:border-emeraldSignal bg-emerald-50 dark:bg-emeraldSignal/10 text-slate-900 dark:text-white font-semibold">Base (1.2x)</button>
+                  <button type="button" data-scenario="bull" class="scenario-btn px-2 py-2 rounded-lg border font-mono text-xs transition-all cursor-pointer border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/60 text-slate-600 dark:text-zinc-400">Bull (3.0x)</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 cipher-card rounded-xl p-6 sm:p-7 bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none flex flex-col justify-between">
+              <div class="space-y-5">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 dark:border-borderDark pb-3">
+                  <div class="flex items-center gap-2 font-mono text-xs">
+                    <span class="inline-block w-2 h-2 rounded-full bg-emeraldDeep dark:bg-emeraldSignal"></span>
+                    <span class="text-emeraldDeep dark:text-emeraldSignal font-semibold">4-YEAR_EQUITY_WATERFALL // LIVE</span>
+                  </div>
+                  <button type="button" onclick="copyLedgerSummary('offer', this)" class="px-2.5 py-1 rounded border border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian font-mono text-[11px] text-slate-700 dark:text-zinc-300 hover:border-emeraldDeep hover:text-emeraldDeep dark:hover:text-emeraldSignal transition-colors cursor-pointer">
+                    📋 Copy Ledger Summary
+                  </button>
+                </div>
+
+                <div class="space-y-4">
+                  <div class="p-4 rounded-lg bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark">
+                    <div class="flex items-center justify-between mb-2">
+                      <span class="font-mono text-xs text-teal-700 dark:text-teal-400 font-semibold">OFFER A // PUBLIC BIG TECH</span>
+                      <span id="out-offA-4yr" class="font-mono text-lg font-bold text-slate-900 dark:text-white">$2,320,000</span>
+                    </div>
+                    <div class="w-full h-3 rounded-full bg-slate-200 dark:bg-zinc-800 overflow-hidden">
+                      <div id="bar-offA" class="spring-bar h-full bg-teal-600 dark:bg-teal-400 rounded-full" style="width: 78%"></div>
+                    </div>
+                    <div class="flex justify-between font-mono text-[11px] text-slate-500 dark:text-zinc-400 mt-2">
+                      <span>Avg Annualized TC: <strong id="out-offA-yr" class="text-slate-900 dark:text-white">$580k/yr</strong></span>
+                      <span>100% Liquid</span>
+                    </div>
+                  </div>
+
+                  <div class="p-4 rounded-lg bg-emerald-50/50 dark:bg-obsidian/70 border border-emerald-200 dark:border-emeraldSignal/35">
+                    <div class="flex items-center justify-between mb-2">
+                      <span class="font-mono text-xs text-emeraldDeep dark:text-emeraldSignal font-semibold">OFFER B // SERIES B/C STARTUP</span>
+                      <span id="out-offB-4yr" class="font-mono text-lg font-bold text-emeraldDeep dark:text-emeraldSignal">$2,780,000</span>
+                    </div>
+                    <div class="w-full h-3 rounded-full bg-slate-200 dark:bg-zinc-800 overflow-hidden">
+                      <div id="bar-offB" class="spring-bar h-full bg-emeraldDeep dark:bg-emeraldSignal rounded-full" style="width: 100%"></div>
+                    </div>
+                    <div class="flex justify-between font-mono text-[11px] text-slate-500 dark:text-zinc-400 mt-2">
+                      <span>Risk-Adj Annual TC: <strong id="out-offB-yr" class="text-emeraldDeep dark:text-emeraldSignal">$695k/yr</strong></span>
+                      <span id="out-offB-scenario-note">At 1.2x net of dilution</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="p-4 rounded-lg bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark">
+                  <div class="font-mono text-[11px] text-amber-700 dark:text-amberWarn uppercase tracking-wider mb-1 font-semibold">OFF-THE-RECORD VERDICT</div>
+                  <p id="offer-verdict-text" class="text-sm text-slate-700 dark:text-zinc-200 leading-relaxed"></p>
+                </div>
+              </div>
+
+              <div class="mt-6 pt-4 border-t border-slate-200 dark:border-borderDark flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <span class="font-mono text-xs text-slate-500 dark:text-zinc-400">Need a candid teardown of a live term sheet?</span>
+                <button type="button" onclick="openIntakeModal('engineers')" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md bg-emeraldDeep dark:bg-emeraldSignal text-white dark:text-obsidian font-mono text-xs font-bold hover:bg-emerald-700 transition-colors cursor-pointer">
+                  Send Offer for Review →
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ENGINEER TAB 3: EQUITY_DILUTION_&_TAX_LEDGER // LIVE -->
+          <div id="eng-panel-dilution" class="hidden fade-swap grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <div class="lg:col-span-5 cipher-card rounded-xl p-6 bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none flex flex-col justify-between space-y-5">
+              <div class="space-y-5">
+                <div class="flex items-center justify-between border-b border-slate-200 dark:border-borderDark pb-3">
+                  <span class="font-mono text-xs font-semibold text-slate-900 dark:text-white tracking-wider">OPTION_GRANT_INPUTS</span>
+                  <span class="font-mono text-[11px] text-emeraldDeep dark:text-emeraldSignal">ISO_TAX_MODEL</span>
+                </div>
+
+                <div>
+                  <div class="flex items-center justify-between mb-2">
+                    <label for="dil-grant-slider" class="font-mono text-xs text-slate-600 dark:text-zinc-400 uppercase">01. Paper Grant Value</label>
+                    <span id="dil-grant-val" class="font-mono text-sm font-bold text-emeraldDeep dark:text-emeraldSignal">$1,200,000</span>
+                  </div>
+                  <input type="range" id="dil-grant-slider" min="200000" max="3000000" step="50000" value="1200000" class="cipher-slider" />
+                </div>
+
+                <div>
+                  <div class="flex items-center justify-between mb-2">
+                    <label for="dil-rounds-slider" class="font-mono text-xs text-slate-600 dark:text-zinc-400 uppercase">02. Future Funding Rounds</label>
+                    <span id="dil-rounds-val" class="font-mono text-sm font-bold text-amber-600 dark:text-amberWarn">2 Rounds (~32% Dilution)</span>
+                  </div>
+                  <input type="range" id="dil-rounds-slider" min="0" max="4" step="1" value="2" class="cipher-slider" />
+                </div>
+
+                <div>
+                  <div class="flex items-center justify-between mb-2">
+                    <label for="dil-exit-slider" class="font-mono text-xs text-slate-600 dark:text-zinc-400 uppercase">03. Exit Multiple vs. Today</label>
+                    <span id="dil-exit-val" class="font-mono text-sm font-bold text-teal-700 dark:text-teal-400">2.5x</span>
+                  </div>
+                  <input type="range" id="dil-exit-slider" min="1" max="8" step="0.5" value="2.5" class="cipher-slider" />
+                </div>
+              </div>
+              <div class="pt-4 border-t border-slate-200 dark:border-borderDark font-mono text-[11px] text-slate-500">
+                ESTIMATES ~28% EFFECTIVE LTCG + STATE TAX
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 cipher-card rounded-xl p-6 sm:p-7 bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none flex flex-col justify-between">
+              <div class="space-y-5">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 dark:border-borderDark pb-3">
+                  <div class="flex items-center gap-2 font-mono text-xs">
+                    <span class="inline-block w-2 h-2 rounded-full bg-emeraldDeep dark:bg-emeraldSignal"></span>
+                    <span class="text-emeraldDeep dark:text-emeraldSignal font-semibold">EQUITY_DILUTION_&_TAX_LEDGER // LIVE</span>
+                  </div>
+                  <button type="button" onclick="copyLedgerSummary('dilution', this)" class="px-2.5 py-1 rounded border border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian font-mono text-[11px] text-slate-700 dark:text-zinc-300 hover:border-emeraldDeep hover:text-emeraldDeep dark:hover:text-emeraldSignal transition-colors cursor-pointer">
+                    📋 Copy Ledger Summary
+                  </button>
+                </div>
+
+                <div class="p-5 rounded-xl bg-emerald-50/60 dark:bg-obsidian/80 border border-emerald-200 dark:border-emeraldSignal/30 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                  <div>
+                    <div class="font-mono text-[11px] text-slate-600 dark:text-zinc-400 uppercase tracking-wider mb-1">Net Post-Tax, Post-Dilution Payout</div>
+                    <div id="dil-net-payout" class="font-mono text-3xl sm:text-4xl font-bold text-emeraldDeep dark:text-emeraldSignal tracking-tight">$1,468,800</div>
+                  </div>
+                  <div class="text-left sm:text-right">
+                    <div class="font-mono text-[11px] text-amber-700 dark:text-amberWarn uppercase font-semibold">10-Yr Exercise Window Value</div>
+                    <div id="dil-window-val" class="font-mono text-lg font-bold text-slate-950 dark:text-white mt-0.5">+$360,000</div>
+                    <div class="text-[11px] text-slate-500 dark:text-zinc-400">Cash/AMT risk avoided on exit</div>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                  <div class="p-4 rounded-lg bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark">
+                    <div class="font-mono text-[11px] text-slate-500 dark:text-zinc-400 uppercase">Gross Exit Value</div>
+                    <div id="dil-gross" class="font-mono text-xl font-bold text-slate-900 dark:text-white mt-1">$2,040,000</div>
+                  </div>
+                  <div class="p-4 rounded-lg bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark">
+                    <div class="font-mono text-[11px] text-slate-500 dark:text-zinc-400 uppercase">Est. Tax Bite</div>
+                    <div id="dil-tax" class="font-mono text-xl font-bold text-amber-600 dark:text-amberWarn mt-1">-$571,200</div>
+                  </div>
+                  <div class="p-4 rounded-lg bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark">
+                    <div class="font-mono text-[11px] text-slate-500 dark:text-zinc-400 uppercase">AMT Risk Flag</div>
+                    <div id="dil-amt-flag" class="font-mono text-sm font-bold text-amber-600 dark:text-amberWarn mt-1.5">HIGH — NEGOTIATE PTE</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-6 pt-4 border-t border-slate-200 dark:border-borderDark flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <span class="font-mono text-xs text-slate-500 dark:text-zinc-400">Never sign options without modeling dilution + 409A spread.</span>
+                <button type="button" onclick="openIntakeModal('engineers')" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md bg-emeraldDeep dark:bg-emeraldSignal text-white dark:text-obsidian font-mono text-xs font-bold hover:bg-emerald-700 transition-colors cursor-pointer">
+                  Decrypt My Offer →
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ENGINEER TAB 4: TIME_TO_SHIP_VELOCITY // LIVE -->
+          <div id="eng-panel-velocity" class="hidden fade-swap grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <div class="lg:col-span-5 cipher-card rounded-xl p-6 bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none flex flex-col justify-between space-y-6">
+              <div class="space-y-6">
+                <div class="flex items-center justify-between border-b border-slate-200 dark:border-borderDark pb-3">
+                  <span class="font-mono text-xs font-semibold text-slate-900 dark:text-white tracking-wider">SEARCH_VELOCITY_INPUTS</span>
+                  <span class="font-mono text-[11px] text-emeraldDeep dark:text-emeraldSignal">21d VS 114d</span>
+                </div>
+
+                <div>
+                  <div class="flex items-center justify-between mb-2">
+                    <label for="vel-tc-slider" class="font-mono text-xs text-slate-600 dark:text-zinc-400 uppercase">01. Target Annual TC</label>
+                    <span id="vel-tc-val" class="font-mono text-sm font-bold text-emeraldDeep dark:text-emeraldSignal">$620,000</span>
+                  </div>
+                  <input type="range" id="vel-tc-slider" min="350000" max="1200000" step="25000" value="620000" class="cipher-slider" />
+                </div>
+
+                <div>
+                  <div class="flex items-center justify-between mb-2">
+                    <label for="vel-raise-slider" class="font-mono text-xs text-slate-600 dark:text-zinc-400 uppercase">02. Expected TC Lift vs. Current</label>
+                    <span id="vel-raise-val" class="font-mono text-sm font-bold text-teal-700 dark:text-teal-400">+$120,000/yr</span>
+                  </div>
+                  <input type="range" id="vel-raise-slider" min="40000" max="300000" step="10000" value="120000" class="cipher-slider" />
+                </div>
+              </div>
+              <div class="pt-4 border-t border-slate-200 dark:border-borderDark font-mono text-[11px] text-slate-500">
+                COMPARES COLD ATS (114d) VS BACKCHANNEL (21d)
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 cipher-card rounded-xl p-6 sm:p-7 bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none flex flex-col justify-between">
+              <div class="space-y-5">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 dark:border-borderDark pb-3">
+                  <div class="flex items-center gap-2 font-mono text-xs">
+                    <span class="inline-block w-2 h-2 rounded-full bg-emeraldDeep dark:bg-emeraldSignal"></span>
+                    <span class="text-emeraldDeep dark:text-emeraldSignal font-semibold">TIME_TO_SHIP_VELOCITY // LIVE</span>
+                  </div>
+                  <button type="button" onclick="copyLedgerSummary('velocity', this)" class="px-2.5 py-1 rounded border border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian font-mono text-[11px] text-slate-700 dark:text-zinc-300 hover:border-emeraldDeep hover:text-emeraldDeep dark:hover:text-emeraldSignal transition-colors cursor-pointer">
+                    📋 Copy Ledger Summary
+                  </button>
+                </div>
+
+                <div class="p-5 rounded-xl bg-emerald-50/60 dark:bg-obsidian/80 border border-emerald-200 dark:border-emeraldSignal/30 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                  <div>
+                    <div class="font-mono text-[11px] text-slate-600 dark:text-zinc-400 uppercase tracking-wider mb-1">Captured Earnings From 93-Day Faster Close</div>
+                    <div id="vel-captured" class="font-mono text-3xl sm:text-4xl font-bold text-emeraldDeep dark:text-emeraldSignal tracking-tight">+$30,575</div>
+                  </div>
+                  <div class="text-left sm:text-right">
+                    <div class="font-mono text-[11px] text-teal-700 dark:text-teal-400 uppercase font-semibold">Extra Sprints Shipped (Yr 1)</div>
+                    <div class="font-mono text-lg font-bold text-slate-950 dark:text-white mt-0.5">+6.5 Sprints</div>
+                  </div>
+                </div>
+
+                <div class="p-4 rounded-xl bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark space-y-3">
+                  <div>
+                    <div class="flex justify-between font-mono text-xs mb-1">
+                      <span class="text-slate-600 dark:text-zinc-400">Cold ATS / Multi-Agency Search</span>
+                      <span class="font-bold text-amber-600 dark:text-amberWarn">114 Days</span>
+                    </div>
+                    <div class="w-full h-3 rounded-full bg-slate-200 dark:bg-zinc-800 overflow-hidden">
+                      <div class="spring-bar h-full rounded-full bg-amber-500" style="width: 100%"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between font-mono text-xs mb-1">
+                      <span class="text-slate-900 dark:text-white font-semibold">TalentCipher Backchannel Mandate</span>
+                      <span class="font-bold text-emeraldDeep dark:text-emeraldSignal">21 Days</span>
+                    </div>
+                    <div class="w-full h-3 rounded-full bg-slate-200 dark:bg-zinc-800 overflow-hidden">
+                      <div class="spring-bar h-full rounded-full bg-emeraldDeep dark:bg-emeraldSignal" style="width: 19%"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-6 pt-4 border-t border-slate-200 dark:border-borderDark flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <span class="font-mono text-xs text-slate-500 dark:text-zinc-400">Skip the 3-month ATS black hole.</span>
+                <button type="button" onclick="openIntakeModal('engineers')" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md bg-emeraldDeep dark:bg-emeraldSignal text-white dark:text-obsidian font-mono text-xs font-bold hover:bg-emerald-700 transition-colors cursor-pointer">
+                  Join Confidential Brief →
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. INTERACTIVE "HIRING FUNNEL LEAK" SIMULATOR                         -->
+    <!-- ===================================================================== -->
+    <section id="funnel-simulator" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 border-t border-slate-200/80 dark:border-borderDark/80">
+      <div class="max-w-6xl mx-auto">
+        <div class="cipher-card rounded-2xl p-6 sm:p-8 bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-200 dark:border-borderDark pb-6 mb-6">
+            <div>
+              <div class="font-mono text-xs text-emeraldDeep dark:text-emeraldSignal uppercase tracking-widest font-semibold mb-1">
+                // MODULE_02 :: HIRING_FUNNEL_LEAK_SIMULATOR
+              </div>
+              <h2 class="text-xl sm:text-2xl font-bold text-slate-950 dark:text-white">
+                Where Staff+ pipelines actually bleed out.
+              </h2>
+            </div>
+
+            <div class="inline-flex p-1 rounded-lg bg-slate-100 dark:bg-obsidian border border-slate-200 dark:border-borderDark self-start md:self-auto">
+              <button type="button" id="funnel-btn-agency" onclick="setFunnelMode('agency')" class="px-3.5 py-2 rounded-md font-mono text-xs font-semibold transition-all cursor-pointer text-slate-600 dark:text-zinc-400">
+                Standard Agency + LeetCode
+              </button>
+              <button type="button" id="funnel-btn-tc" onclick="setFunnelMode('tc')" class="px-3.5 py-2 rounded-md font-mono text-xs font-semibold transition-all cursor-pointer bg-emeraldDeep dark:bg-emeraldSignal text-white dark:text-obsidian">
+                TalentCipher Protocol
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-5 gap-3 sm:gap-4 mb-6">
+            <div class="p-4 rounded-xl bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark">
+              <div class="font-mono text-[10px] text-slate-500 dark:text-zinc-400 uppercase mb-1">01. Sourced</div>
+              <div id="fn-val-1" class="font-mono text-2xl font-bold text-slate-900 dark:text-white">5</div>
+              <div class="w-full h-2 rounded-full bg-slate-200 dark:bg-zinc-800 mt-2 overflow-hidden">
+                <div id="fn-bar-1" class="spring-bar h-full rounded-full bg-emeraldDeep dark:bg-emeraldSignal" style="width: 100%"></div>
+              </div>
+              <div id="fn-sub-1" class="text-[11px] text-slate-500 dark:text-zinc-400 mt-1.5">Pre-calibrated ICs</div>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark">
+              <div class="font-mono text-[10px] text-slate-500 dark:text-zinc-400 uppercase mb-1">02. Tech Screen</div>
+              <div id="fn-val-2" class="font-mono text-2xl font-bold text-slate-900 dark:text-white">4</div>
+              <div class="w-full h-2 rounded-full bg-slate-200 dark:bg-zinc-800 mt-2 overflow-hidden">
+                <div id="fn-bar-2" class="spring-bar h-full rounded-full bg-emeraldDeep dark:bg-emeraldSignal" style="width: 80%"></div>
+              </div>
+              <div id="fn-sub-2" class="text-[11px] text-slate-500 dark:text-zinc-400 mt-1.5">80% pass rate</div>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark">
+              <div class="font-mono text-[10px] text-slate-500 dark:text-zinc-400 uppercase mb-1">03. Onsite Loop</div>
+              <div id="fn-val-3" class="font-mono text-2xl font-bold text-slate-900 dark:text-white">3</div>
+              <div class="w-full h-2 rounded-full bg-slate-200 dark:bg-zinc-800 mt-2 overflow-hidden">
+                <div id="fn-bar-3" class="spring-bar h-full rounded-full bg-emeraldDeep dark:bg-emeraldSignal" style="width: 60%"></div>
+              </div>
+              <div id="fn-sub-3" class="text-[11px] text-slate-500 dark:text-zinc-400 mt-1.5">Live arch teardown</div>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 dark:bg-obsidian/70 border border-slate-200 dark:border-borderDark">
+              <div class="font-mono text-[10px] text-slate-500 dark:text-zinc-400 uppercase mb-1">04. Offer Extended</div>
+              <div id="fn-val-4" class="font-mono text-2xl font-bold text-slate-900 dark:text-white">2</div>
+              <div class="w-full h-2 rounded-full bg-slate-200 dark:bg-zinc-800 mt-2 overflow-hidden">
+                <div id="fn-bar-4" class="spring-bar h-full rounded-full bg-emeraldDeep dark:bg-emeraldSignal" style="width: 40%"></div>
+              </div>
+              <div id="fn-sub-4" class="text-[11px] text-slate-500 dark:text-zinc-400 mt-1.5">Comp pre-aligned</div>
+            </div>
+            <div class="p-4 rounded-xl bg-emerald-50/70 dark:bg-emeraldSignal/10 border border-emerald-200 dark:border-emeraldSignal/40">
+              <div class="font-mono text-[10px] text-emerald-700 dark:text-emeraldSignal uppercase font-semibold mb-1">05. Signed</div>
+              <div id="fn-val-5" class="font-mono text-2xl font-bold text-emeraldDeep dark:text-emeraldSignal">1 (21d)</div>
+              <div class="w-full h-2 rounded-full bg-emerald-200/70 dark:bg-zinc-800 mt-2 overflow-hidden">
+                <div id="fn-bar-5" class="spring-bar h-full rounded-full bg-emeraldDeep dark:bg-emeraldSignal" style="width: 92%"></div>
+              </div>
+              <div id="fn-sub-5" class="text-[11px] text-emerald-800 dark:text-emerald-300 mt-1.5">92% offer acceptance</div>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-3 border-t border-slate-200 dark:border-borderDark font-mono text-xs">
+            <span id="funnel-summary" class="text-slate-600 dark:text-zinc-300">
+              <strong class="text-emeraldDeep dark:text-emeraldSignal">TALENT_CIPHER:</strong> 14 total engineering interview hours spent to close 1 Staff+ hire.
+            </span>
+            <span id="funnel-efficiency-tag" class="px-2.5 py-1 rounded bg-emerald-50 dark:bg-emeraldSignal/15 text-emerald-700 dark:text-emeraldSignal border border-emerald-200 dark:border-emeraldSignal/30 self-start sm:self-auto">
+              SIGNAL_EFFICIENCY: 94%
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 6. "THE CIPHER" — TWO-SIDED MANIFESTO                                 -->
+    <!-- ===================================================================== -->
+    <section id="the-cipher" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 border-t border-slate-200/80 dark:border-borderDark/80">
+      <div class="max-w-6xl mx-auto">
+        <div class="max-w-3xl mb-12">
+          <div class="font-mono text-xs text-emeraldDeep dark:text-emeraldSignal uppercase tracking-widest mb-2 font-semibold">
+            // MODULE_03 :: THE_CIPHER_MANIFESTO
+          </div>
+          <h2 class="text-2xl sm:text-4xl font-bold tracking-tight text-slate-950 dark:text-white">
+            Two sides of the same broken market.
+          </h2>
+          <p class="text-slate-600 dark:text-zinc-400 mt-3 text-sm sm:text-base leading-relaxed">
+            Recruiting breaks down because both sides operate on outdated playbooks. Leadership buys volume instead of signal; Staff+ engineers under-price leverage because comp data is obscured.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
+          <div class="cipher-card rounded-xl p-6 sm:p-8 flex flex-col bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none">
+            <div class="flex items-center justify-between border-b border-slate-200 dark:border-borderDark pb-4 mb-6">
+              <div>
+                <div class="font-mono text-[11px] text-amber-600 dark:text-amberWarn uppercase tracking-widest font-semibold">FOR LEADERSHIP // VPEs &amp; FOUNDERS</div>
+                <h3 class="text-xl font-bold text-slate-950 dark:text-white mt-1">3 Broken Hiring Myths Exposed</h3>
+              </div>
+              <span class="font-mono text-xs px-2.5 py-1 rounded bg-amber-50 dark:bg-amberWarn/10 text-amber-700 dark:text-amberWarn border border-amber-200 dark:border-amberWarn/30">MYTH_LOG</span>
+            </div>
+            <div class="space-y-6 flex-1">
+              <div class="pl-4 border-l-2 border-amber-500/80">
+                <div class="font-mono text-xs text-amber-600 dark:text-amberWarn mb-1">01 // THE LEETCODE FILTER ILLUSION</div>
+                <h4 class="text-base font-semibold text-slate-900 dark:text-white mb-1.5">Standard algorithmic loops systematically filter out actual Staff+ builders.</h4>
+                <p class="text-sm text-slate-600 dark:text-zinc-400 leading-relaxed">A Principal Engineer who owns a 40k-GPU inference fleet isn't spending weekends grinding dynamic programming puzzles. If your loop tests trivia instead of ambiguous system tradeoffs, you select for test-takers.</p>
+              </div>
+              <div class="pl-4 border-l-2 border-amber-500/80">
+                <div class="font-mono text-xs text-amber-600 dark:text-amberWarn mb-1">02 // THE 25% CONTINGENCY AGENCY TAX</div>
+                <h4 class="text-base font-semibold text-slate-900 dark:text-white mb-1.5">Generic agency recruiters charge more and quietly burn your brand with top 1% ICs.</h4>
+                <p class="text-sm text-slate-600 dark:text-zinc-400 leading-relaxed">When contingency recruiters blast the same Principal Security Architect with copy-pasted InMails that misread their stack, they blacklist your company as undisciplined.</p>
+              </div>
+              <div class="pl-4 border-l-2 border-amber-500/80">
+                <div class="font-mono text-xs text-amber-600 dark:text-amberWarn mb-1">03 // THE "BAR RAISER" SCOPE MASK</div>
+                <h4 class="text-base font-semibold text-slate-900 dark:text-white mb-1.5">"Culture fit" rejections usually hide an undefined technical mandate.</h4>
+                <p class="text-sm text-slate-600 dark:text-zinc-400 leading-relaxed">If your panel can't state the exact 6-month architectural problem this hire will own, senior candidates smell politics immediately and withdraw before offer stage.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cipher-card rounded-xl p-6 sm:p-8 flex flex-col bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none">
+            <div class="flex items-center justify-between border-b border-slate-200 dark:border-borderDark pb-4 mb-6">
+              <div>
+                <div class="font-mono text-[11px] text-emeraldDeep dark:text-emeraldSignal uppercase tracking-widest font-semibold">FOR STAFF+ ENGINEERS // L6–L8</div>
+                <h3 class="text-xl font-bold text-slate-950 dark:text-white mt-1">3 Tactical Career &amp; Comp Truths</h3>
+              </div>
+              <span class="font-mono text-xs px-2.5 py-1 rounded bg-emerald-50 dark:bg-emeraldSignal/10 text-emerald-700 dark:text-emeraldSignal border border-emerald-200 dark:border-emeraldSignal/30">LEVERAGE_KEY</span>
+            </div>
+            <div class="space-y-6 flex-1">
+              <div class="pl-4 border-l-2 border-emeraldDeep dark:border-emeraldSignal">
+                <div class="font-mono text-xs text-emeraldDeep dark:text-emeraldSignal mb-1">01 // EQUITY MATH OVER PAPER VALUATION</div>
+                <h4 class="text-base font-semibold text-slate-900 dark:text-white mb-1.5">Price Series B refreshers, liquidation preferences, and dilution—not headline valuation.</h4>
+                <p class="text-sm text-slate-600 dark:text-zinc-400 leading-relaxed">A $1.2M paper grant with 2x participating preferred overhang and a 90-day post-termination exercise window is a golden handcuff. Always ask for fully diluted share count and extended exercise windows.</p>
+              </div>
+              <div class="pl-4 border-l-2 border-emeraldDeep dark:border-emeraldSignal">
+                <div class="font-mono text-xs text-emeraldDeep dark:text-emeraldSignal mb-1">02 // BYPASS THE ATS BLACK HOLE</div>
+                <h4 class="text-base font-semibold text-slate-900 dark:text-white mb-1.5">The best Principal roles never hit a public careers page.</h4>
+                <p class="text-sm text-slate-600 dark:text-zinc-400 leading-relaxed">Founders and VPEs create bespoke L7/L8 mandates around specific technical inflection points—cutting inference cost 4x or hardening multi-tenant isolation.</p>
+              </div>
+              <div class="pl-4 border-l-2 border-emeraldDeep dark:border-emeraldSignal">
+                <div class="font-mono text-xs text-emeraldDeep dark:text-emeraldSignal mb-1">03 // NEVER ANCHOR ON YOUR CURRENT W-2</div>
+                <h4 class="text-base font-semibold text-slate-900 dark:text-white mb-1.5">Your current comp reflects yesterday's market, not your replacement cost.</h4>
+                <p class="text-sm text-slate-600 dark:text-zinc-400 leading-relaxed">Disclosing your current base lets companies benchmark you against your past instead of the revenue or latency risk you eliminate. Anchor on verified 2026 P75–P90 bands.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 7. DECRYPTED PLACEMENTS (CLICK-TO-DECRYPT REDACTIONS)                 -->
+    <!-- ===================================================================== -->
+    <section id="decrypted-placements" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 border-t border-slate-200/80 dark:border-borderDark/80">
+      <div class="max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+          <div>
+            <div class="font-mono text-xs text-emeraldDeep dark:text-emeraldSignal uppercase tracking-widest mb-2 font-semibold">
+              // MODULE_04 :: DECRYPTED_PLACEMENTS
+            </div>
+            <h2 class="text-2xl sm:text-4xl font-bold tracking-tight text-slate-950 dark:text-white">
+              Execution dossiers. Click redactions to decrypt.
+            </h2>
+            <p class="text-slate-600 dark:text-zinc-400 mt-2 max-w-2xl text-sm sm:text-base">
+              Anonymized records from recent retained mandates. Click any <span class="font-mono text-xs text-emeraldDeep dark:text-emeraldSignal">[ENCRYPTED]</span> badge to reveal verified comp &amp; deal terms.
+            </p>
+          </div>
+          <button
+            type="button"
+            onclick="decryptAllRedactions()"
+            class="self-start md:self-auto px-3.5 py-1.5 rounded-md border border-emerald-200 dark:border-emeraldSignal/30 bg-emerald-50 dark:bg-emeraldSignal/10 font-mono text-xs font-semibold text-emerald-700 dark:text-emeraldSignal hover:bg-emerald-100 transition-colors cursor-pointer"
+          >
+            DECRYPT_ALL_DOSSIERS 🔓
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <article class="cipher-card rounded-xl overflow-hidden flex flex-col bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none">
+            <div class="px-5 py-3.5 border-b border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/80 flex items-center justify-between">
+              <span class="font-mono text-xs font-semibold text-emeraldDeep dark:text-emeraldSignal">DOSSIER // CASE_01</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-emerald-50 dark:bg-emeraldSignal/15 text-emerald-700 dark:text-emeraldSignal border border-emerald-200 dark:border-emeraldSignal/30">18 DAYS</span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+              <div>
+                <div class="font-mono text-[11px] text-slate-500 dark:text-zinc-400 uppercase tracking-wider mb-2">SERIES B AI INFRASTRUCTURE · SF</div>
+                <h3 class="text-lg font-bold text-slate-950 dark:text-white leading-snug mb-4">Placed Founding AI Infra Lead at Series B startup in 18 days.</h3>
+                <div class="space-y-3 text-sm">
+                  <div>
+                    <span class="font-mono text-[11px] text-teal-700 dark:text-teal-400 uppercase font-semibold block mb-0.5">Candidate Pedigree</span>
+                    <p class="text-slate-600 dark:text-zinc-400 leading-relaxed">Former Staff GPU Systems Engineer from a frontier lab; architected multi-node scheduling across 16k+ H100s.</p>
+                  </div>
+                  <div>
+                    <span class="font-mono text-[11px] text-amber-600 dark:text-amberWarn uppercase font-semibold block mb-0.5">Closed Package</span>
+                    <button type="button" class="redacted-chip is-locked" data-secret="$310k Base + 0.55% Equity ($720k Y1 TC)" onclick="decryptChip(this)">
+                      <span>🔒</span><span>[CLICK TO DECRYPT COMP]</span>
+                    </button>
+                  </div>
+                  <div>
+                    <span class="font-mono text-[11px] text-emeraldDeep dark:text-emeraldSignal uppercase font-semibold block mb-0.5">Verified Outcome</span>
+                    <p class="text-slate-800 dark:text-zinc-200 leading-relaxed">3 calibrated introductions, 2 onsites, 1 signed offer. Cut p99 inference tail latency by 41% within 60 days.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="pt-4 border-t border-slate-200 dark:border-borderDark flex items-center justify-between font-mono text-[11px] text-slate-500 dark:text-zinc-400">
+                <span>SLATE_SIZE: 3</span>
+                <span class="text-emeraldDeep dark:text-emeraldSignal font-semibold">RETENTION: 14+ MOS</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="cipher-card rounded-xl overflow-hidden flex flex-col bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none">
+            <div class="px-5 py-3.5 border-b border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/80 flex items-center justify-between">
+              <span class="font-mono text-xs font-semibold text-emeraldDeep dark:text-emeraldSignal">DOSSIER // CASE_02</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-emerald-50 dark:bg-emeraldSignal/15 text-emerald-700 dark:text-emeraldSignal border border-emerald-200 dark:border-emeraldSignal/30">STALL BROKEN</span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+              <div>
+                <div class="font-mono text-[11px] text-slate-500 dark:text-zinc-400 uppercase tracking-wider mb-2">SERIES C CLOUD INFRA LEADER · REMOTE</div>
+                <h3 class="text-lg font-bold text-slate-950 dark:text-white leading-snug mb-4">Closed Principal Kernel &amp; Security Architect after a 7-month stall.</h3>
+                <div class="space-y-3 text-sm">
+                  <div>
+                    <span class="font-mono text-[11px] text-teal-700 dark:text-teal-400 uppercase font-semibold block mb-0.5">Candidate Pedigree</span>
+                    <p class="text-slate-600 dark:text-zinc-400 leading-relaxed">L8 Principal eBPF &amp; Linux Kernel Security Lead from hyperscale cloud; author of container isolation primitives.</p>
+                  </div>
+                  <div>
+                    <span class="font-mono text-[11px] text-amber-600 dark:text-amberWarn uppercase font-semibold block mb-0.5">Closed Package</span>
+                    <button type="button" class="redacted-chip is-locked" data-secret="$365k Base + $110k Sign-On + $1.4M RSUs" onclick="decryptChip(this)">
+                      <span>🔒</span><span>[CLICK TO DECRYPT COMP]</span>
+                    </button>
+                  </div>
+                  <div>
+                    <span class="font-mono text-[11px] text-emeraldDeep dark:text-emeraldSignal uppercase font-semibold block mb-0.5">Verified Outcome</span>
+                    <p class="text-slate-800 dark:text-zinc-200 leading-relaxed">Restructured equity + sign-on bridge, eliminated 2 redundant panels, closed in 24 days. Unblocked $18M FedRAMP pipeline.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="pt-4 border-t border-slate-200 dark:border-borderDark flex items-center justify-between font-mono text-[11px] text-slate-500 dark:text-zinc-400">
+                <span>SLATE_SIZE: 4</span>
+                <span class="text-emeraldDeep dark:text-emeraldSignal font-semibold">OFFER_ACCEPT: 100%</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="cipher-card rounded-xl overflow-hidden flex flex-col bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none">
+            <div class="px-5 py-3.5 border-b border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/80 flex items-center justify-between">
+              <span class="font-mono text-xs font-semibold text-emeraldDeep dark:text-emeraldSignal">DOSSIER // CASE_03</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-emerald-50 dark:bg-emeraldSignal/15 text-emerald-700 dark:text-emeraldSignal border border-emerald-200 dark:border-emeraldSignal/30">26 DAYS · 3 HIRES</span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+              <div>
+                <div class="font-mono text-[11px] text-slate-500 dark:text-zinc-400 uppercase tracking-wider mb-2">AI DEVELOPER TOOLS · NYC / HYBRID</div>
+                <h3 class="text-lg font-bold text-slate-950 dark:text-white leading-snug mb-4">Built a 3-person Staff ML Inference pod (ex-Frontier Lab) in 26 days.</h3>
+                <div class="space-y-3 text-sm">
+                  <div>
+                    <span class="font-mono text-[11px] text-teal-700 dark:text-teal-400 uppercase font-semibold block mb-0.5">Candidate Pedigree</span>
+                    <p class="text-slate-600 dark:text-zinc-400 leading-relaxed">3 interconnected Staff ICs (quantization, speculative decoding, Rust serving engine) who had shipped together.</p>
+                  </div>
+                  <div>
+                    <span class="font-mono text-[11px] text-amber-600 dark:text-amberWarn uppercase font-semibold block mb-0.5">Fee Saved vs. 25% Agency</span>
+                    <button type="button" class="redacted-chip is-locked" data-secret="$54,600 Direct Fee Saved (19% Flat)" onclick="decryptChip(this)">
+                      <span>🔒</span><span>[CLICK TO DECRYPT SAVINGS]</span>
+                    </button>
+                  </div>
+                  <div>
+                    <span class="font-mono text-[11px] text-emeraldDeep dark:text-emeraldSignal uppercase font-semibold block mb-0.5">Verified Outcome</span>
+                    <p class="text-slate-800 dark:text-zinc-200 leading-relaxed">Executed confidential pod lift under NDA with zero public job posts. Shipped v2 inference runtime 5 weeks ahead of target.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="pt-4 border-t border-slate-200 dark:border-borderDark flex items-center justify-between font-mono text-[11px] text-slate-500 dark:text-zinc-400">
+                <span>LEAKS: 0</span>
+                <span class="text-emeraldDeep dark:text-emeraldSignal font-semibold">POD_VELOCITY: 3x</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 8. FRICTIONLESS CONVERSION SECTION                                    -->
+    <!-- ===================================================================== -->
+    <section class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 border-t border-slate-200/80 dark:border-borderDark/80">
+      <div class="max-w-4xl mx-auto">
+        <div class="cipher-card rounded-2xl p-8 sm:p-12 text-center relative overflow-hidden bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-soft-light dark:shadow-none">
+          <div class="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-emerald-500/20 via-emeraldDeep dark:via-emeraldSignal to-teal-500/20"></div>
+
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 dark:bg-emeraldSignal/10 border border-emerald-200 dark:border-emeraldSignal/30 font-mono text-[11px] text-emerald-700 dark:text-emeraldSignal mb-6">
+            <span class="w-1.5 h-1.5 rounded-full bg-emeraldDeep dark:bg-emeraldSignal animate-pulse"></span>
+            <span id="closing-eyebrow">DIRECT ENCRYPTED CHANNEL // HIRING LEADERS</span>
+          </div>
+
+          <h2 id="closing-headline" class="text-2xl sm:text-4xl font-bold tracking-tight text-slate-950 dark:text-white mb-4">
+            Ready to close the Staff+ role that's blocking your roadmap?
+          </h2>
+
+          <p id="closing-subheadline" class="text-slate-600 dark:text-zinc-400 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed mb-8">
+            Send us the role, the actual technical bottleneck, and your real comp band. We'll respond within 24 hours with 3 anonymized, market-calibrated profiles—no pitch deck, no retainer pressure.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5">
+            <button type="button" onclick="openIntakeModal()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-lg bg-emeraldDeep dark:bg-emeraldSignal text-white dark:text-obsidian font-mono text-sm font-bold hover:bg-emerald-700 transition-all shadow-emerald-glow cursor-pointer">
+              <span id="closing-cta-text">Request a Candidate Calibration</span>
+              <span aria-hidden="true">→</span>
+            </button>
+            <button type="button" onclick="togglePersonaAndScroll()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-lg border border-slate-300 dark:border-borderDark bg-slate-50 dark:bg-obsidian text-slate-700 dark:text-zinc-400 hover:text-slate-950 dark:hover:text-white font-mono text-xs transition-all cursor-pointer">
+              <span id="closing-switch-text">Switch to Staff+ Engineer Mode ⇄</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="relative z-10 border-t border-slate-200 dark:border-borderDark bg-white/90 dark:bg-obsidian py-10 px-4 sm:px-6 lg:px-8 transition-colors">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-slate-500 dark:text-zinc-400">
+      <div class="flex items-center gap-3">
+        <img id="footer-logo-img" src="./logo-circular-light.png" alt="TalentCipher" class="w-6 h-6 rounded-full border border-slate-200 dark:border-borderDark" />
+        <span class="text-slate-900 dark:text-zinc-100 font-bold">TALENT_CIPHER // [01]</span>
+        <span class="text-slate-300 dark:text-zinc-700">|</span>
+        <span>SF · NYC · SEATTLE · LONDON</span>
+      </div>
+      <div class="flex items-center gap-5">
+        <button type="button" onclick="openCmdPalette()" class="hover:text-emeraldDeep dark:hover:text-emeraldSignal transition-colors cursor-pointer">CMD+K TERMINAL</button>
+        <span class="text-slate-300 dark:text-zinc-700">|</span>
+        <span>&copy; 2026 TalentCipher LLC</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- COMMAND PALETTE MODAL -->
+  <div id="cmd-palette-modal" role="dialog" aria-modal="true" aria-label="Command Palette" class="fixed inset-0 z-50 hidden items-start justify-center pt-[14vh] px-4 bg-slate-950/60 backdrop-blur-sm">
+    <div class="w-full max-w-lg rounded-xl bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-2xl overflow-hidden fade-swap">
+      <div class="flex items-center gap-3 px-4 py-3.5 border-b border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/70">
+        <span class="font-mono text-xs text-emeraldDeep dark:text-emeraldSignal font-bold">&gt;_</span>
+        <input type="text" id="cmd-search-input" placeholder="Type a command, jump to ledger, or toggle theme..." autocomplete="off" class="w-full bg-transparent text-sm font-mono text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none" />
+        <kbd class="px-1.5 py-0.5 rounded bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark font-mono text-[10px] text-slate-500">ESC</kbd>
+      </div>
+      <div id="cmd-results-list" class="max-h-72 overflow-y-auto p-2 space-y-1"></div>
+      <div class="px-4 py-2 border-t border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/60 flex items-center justify-between font-mono text-[10px] text-slate-500">
+        <span>TALENT_CIPHER // QUICK_NAV</span><span>CLICK OR PRESS ENTER</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- DUAL-FUNNEL INTAKE MODAL -->
+  <div id="intake-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-slate-950/70 backdrop-blur-md">
+    <div class="relative w-full max-w-xl rounded-2xl bg-white dark:bg-surfaceDark border border-slate-200 dark:border-borderDark shadow-2xl overflow-hidden fade-swap">
+      <div class="h-1 w-full bg-gradient-to-r from-emerald-500/20 via-emeraldDeep dark:via-emeraldSignal to-teal-500/40"></div>
+      <div class="px-6 py-4 border-b border-slate-200 dark:border-borderDark flex items-center justify-between bg-slate-50 dark:bg-obsidian/60">
+        <div class="flex items-center gap-2.5 font-mono text-xs">
+          <span class="w-2 h-2 rounded-full bg-emeraldDeep dark:bg-emeraldSignal animate-pulse"></span>
+          <span id="modal-channel-tag" class="text-emeraldDeep dark:text-emeraldSignal font-semibold">CHANNEL // CANDIDATE_CALIBRATION</span>
+        </div>
+        <button type="button" onclick="closeIntakeModal()" aria-label="Close modal" class="p-1.5 rounded-md text-slate-500 dark:text-zinc-400 hover:bg-slate-200 dark:hover:bg-zinc-800 cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+        </button>
+      </div>
+
+      <div id="modal-form-view" class="p-6 sm:p-7">
+        <div class="grid grid-cols-2 gap-1.5 p-1 rounded-lg bg-slate-100 dark:bg-obsidian border border-slate-200 dark:border-borderDark mb-6">
+          <button type="button" id="modal-tab-leaders" onclick="setModalMode('leaders')" class="py-2 rounded-md font-mono text-xs font-semibold transition-all cursor-pointer bg-emeraldDeep dark:bg-emeraldSignal text-white dark:text-obsidian">Hiring Leader</button>
+          <button type="button" id="modal-tab-engineers" onclick="setModalMode('engineers')" class="py-2 rounded-md font-mono text-xs font-semibold transition-all cursor-pointer text-slate-600 dark:text-zinc-400">Staff+ Engineer</button>
+        </div>
+
+        <h3 id="modal-title" class="text-xl font-bold text-slate-950 dark:text-white mb-1">Request a Candidate Calibration</h3>
+        <p id="modal-desc" class="text-sm text-slate-600 dark:text-zinc-400 mb-6">Tell us the role and the real technical bottleneck. We reply within 24 hours with calibrated market signal.</p>
+
+        <form id="intake-form" novalidate class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="input-name" class="block font-mono text-[11px] text-slate-500 dark:text-zinc-400 uppercase tracking-wider mb-1.5">Full Name *</label>
+              <input type="text" id="input-name" name="name" required placeholder="Alex Rivera" class="w-full px-3.5 py-2.5 rounded-lg bg-slate-50 dark:bg-obsidian border border-slate-300 dark:border-borderDark text-sm text-slate-900 dark:text-white focus:outline-none focus:border-emeraldDeep" />
+            </div>
+            <div>
+              <label for="input-email" class="block font-mono text-[11px] text-slate-500 dark:text-zinc-400 uppercase tracking-wider mb-1.5"><span id="label-email">Work Email *</span></label>
+              <input type="email" id="input-email" name="email" required placeholder="alex@company.com" class="w-full px-3.5 py-2.5 rounded-lg bg-slate-50 dark:bg-obsidian border border-slate-300 dark:border-borderDark text-sm text-slate-900 dark:text-white focus:outline-none focus:border-emeraldDeep" />
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="input-primary" class="block font-mono text-[11px] text-slate-500 dark:text-zinc-400 uppercase tracking-wider mb-1.5"><span id="label-primary">Company &amp; Stage *</span></label>
+              <input type="text" id="input-primary" name="primary" required placeholder="Acme AI (Series B)" class="w-full px-3.5 py-2.5 rounded-lg bg-slate-50 dark:bg-obsidian border border-slate-300 dark:border-borderDark text-sm text-slate-900 dark:text-white focus:outline-none focus:border-emeraldDeep" />
+            </div>
+            <div>
+              <label for="input-domain" class="block font-mono text-[11px] text-slate-500 dark:text-zinc-400 uppercase tracking-wider mb-1.5"><span id="label-domain">Primary Domain *</span></label>
+              <select id="input-domain" name="domain" class="w-full px-3.5 py-2.5 rounded-lg bg-slate-50 dark:bg-obsidian border border-slate-300 dark:border-borderDark text-sm text-slate-900 dark:text-white focus:outline-none focus:border-emeraldDeep">
+                <option value="AI / ML Systems">AI / ML Systems</option>
+                <option value="Distributed Infrastructure">Distributed Infrastructure</option>
+                <option value="Security / Kernel">Security / Kernel</option>
+                <option value="Engineering Leadership (VP / Head)">Engineering Leadership (VP / Head)</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label for="input-context" class="block font-mono text-[11px] text-slate-500 dark:text-zinc-400 uppercase tracking-wider mb-1.5"><span id="label-context">Role Scope / Bottleneck (Optional)</span></label>
+            <textarea id="input-context" name="context" rows="3" placeholder="e.g., Need a Staff Inference Engineer..." class="w-full px-3.5 py-2.5 rounded-lg bg-slate-50 dark:bg-obsidian border border-slate-300 dark:border-borderDark text-sm text-slate-900 dark:text-white focus:outline-none focus:border-emeraldDeep resize-none"></textarea>
+          </div>
+          <div id="form-error" class="hidden px-3.5 py-2 rounded-lg bg-amber-50 dark:bg-amberWarn/10 border border-amber-300 font-mono text-xs text-amber-700 dark:text-amberWarn">
+            Please enter a valid name, email address, and required context field.
+          </div>
+          <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <span class="font-mono text-[11px] text-slate-500 dark:text-zinc-400">// Strict NDA &amp; zero third-party sharing</span>
+            <button type="submit" class="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-lg bg-emeraldDeep dark:bg-emeraldSignal text-white dark:text-obsidian font-mono text-xs font-bold hover:bg-emerald-700 transition-all shadow-emerald-glow cursor-pointer">
+              <span id="modal-submit-label">TRANSMIT_CALIBRATION</span><span>→</span>
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <div id="modal-success-view" class="hidden p-8 text-center space-y-5 fade-swap">
+        <div class="w-12 h-12 rounded-full bg-emerald-50 dark:bg-emeraldSignal/15 border border-emerald-200 flex items-center justify-center mx-auto text-emeraldDeep dark:text-emeraldSignal">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+        </div>
+        <div>
+          <div class="font-mono text-xs text-emeraldDeep dark:text-emeraldSignal uppercase tracking-widest mb-1.5">TRANSMISSION ENCRYPTED &amp; RECEIVED</div>
+          <h3 class="text-xl font-bold text-slate-950 dark:text-white">Dossier logged. Direct partner review underway.</h3>
+          <p id="success-message" class="text-sm text-slate-600 dark:text-zinc-400 mt-2 max-w-md mx-auto leading-relaxed"></p>
+        </div>
+        <div class="inline-block px-4 py-2 rounded-lg bg-slate-100 dark:bg-obsidian border border-slate-200 dark:border-borderDark font-mono text-xs text-slate-600 dark:text-zinc-400">
+          REF_ID: <span id="success-ref-id" class="text-emeraldDeep dark:text-emeraldSignal font-semibold">TC-2026-8492</span>
+        </div>
+        <div class="pt-2">
+          <button type="button" onclick="closeIntakeModal()" class="px-5 py-2.5 rounded-lg border border-slate-300 dark:border-borderDark bg-white dark:bg-obsidian text-slate-900 dark:text-white font-mono text-xs cursor-pointer">Return to Terminal</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- VANILLA JAVASCRIPT ENGINE                                             -->
+  <!-- ===================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* 0. THEME ENGINE */
+      function applyTheme(theme) {
+        const isDark = theme === 'dark';
+        document.documentElement.classList.toggle('dark', isDark);
+        document.getElementById('icon-moon').classList.toggle('hidden', isDark);
+        document.getElementById('icon-sun').classList.toggle('hidden', !isDark);
+        const logoSrc = isDark ? './logo-circular-dark.png' : './logo-circular-light.png';
+        document.getElementById('nav-logo-img').src = logoSrc;
+        document.getElementById('footer-logo-img').src = logoSrc;
+        const favHref = isDark ? './favicon-dark.ico' : './favicon-light.ico';
+        document.getElementById('dynamic-favicon').href = favHref;
+        document.getElementById('dynamic-shortcut-icon').href = favHref;
+        try { localStorage.setItem('tc_theme', theme); } catch (e) {}
+      }
+      window.toggleTheme = function () {
+        applyTheme(document.documentElement.classList.contains('dark') ? 'light' : 'dark');
+      };
+      let savedTheme = 'light';
+      try { savedTheme = localStorage.getItem('tc_theme') || 'light'; } catch (e) {}
+      applyTheme(savedTheme);
+
+      /* 1. CIPHER DECODE & CLICK-TO-DECRYPT */
+      const CIPHER_CHARS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#$%&*+/<>[]_';
+      function decodeText(el, finalText, durationMs = 420) {
+        if (!el) return;
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { el.textContent = finalText; return; }
+        const totalFrames = Math.max(10, Math.floor(durationMs / 24));
+        let frame = 0;
+        if (el._decodeInterval) clearInterval(el._decodeInterval);
+        el._decodeInterval = setInterval(() => {
+          frame++;
+          const revealCount = Math.floor((frame / totalFrames) * finalText.length);
+          let out = '';
+          for (let i = 0; i < finalText.length; i++) {
+            const ch = finalText[i];
+            out += (ch === ' ' || ch === '\n' || i < revealCount) ? ch : CIPHER_CHARS[Math.floor(Math.random() * CIPHER_CHARS.length)];
+          }
+          el.textContent = out;
+          if (frame >= totalFrames) { clearInterval(el._decodeInterval); el.textContent = finalText; }
+        }, 24);
+      }
+
+      window.decryptChip = function (btn) {
+        if (!btn || btn.classList.contains('is-decrypted')) return;
+        const secret = btn.getAttribute('data-secret');
+        btn.classList.remove('is-locked'); btn.classList.add('is-decrypted');
+        btn.innerHTML = '<span>🔓</span><span class="secret-span"></span>';
+        decodeText(btn.querySelector('.secret-span'), secret, 480);
+      };
+      window.decryptAllRedactions = function () {
+        document.querySelectorAll('.redacted-chip.is-locked').forEach((chip, i) => setTimeout(() => window.decryptChip(chip), i * 120));
+      };
+      function formatUSD(n) { return '$' + Math.round(n).toLocaleString('en-US'); }
+
+      /* 2. COPY LEDGER SUMMARY (FOR SLACK / EMAIL TO CFO OR CO-FOUNDER) */
+      const ledgerSummaries = {};
+      window.copyLedgerSummary = function (key, btn) {
+        const text = ledgerSummaries[key] || 'TalentCipher Ledger Summary';
+        const done = () => {
+          const orig = btn.textContent;
+          btn.textContent = '✓ COPIED TO CLIPBOARD';
+          btn.classList.add('border-emeraldDeep', 'text-emeraldDeep', 'dark:text-emeraldSignal');
+          setTimeout(() => {
+            btn.textContent = orig;
+            btn.classList.remove('border-emeraldDeep', 'text-emeraldDeep', 'dark:text-emeraldSignal');
+          }, 1800);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done).catch(() => {
+            const ta = document.createElement('textarea');
+            ta.value = text; document.body.appendChild(ta); ta.select();
+            document.execCommand('copy'); document.body.removeChild(ta); done();
+          });
+        } else {
+          const ta = document.createElement('textarea');
+          ta.value = text; document.body.appendChild(ta); ta.select();
+          document.execCommand('copy'); document.body.removeChild(ta); done();
+        }
+      };
+
+      /* 3. PERSONA & SUB-TAB STATE */
+      let activePersona = 'leaders';
+      let modalMode = 'leaders';
+
+      const PERSONA_COPY = {
+        leaders: {
+          eyebrow: 'OFF-THE-RECORD TECHNICAL RECRUITING // FOUNDERS & VPEs',
+          headline: 'Stop losing Staff+ hires to broken loops and agency spam.',
+          subheadline: 'We sit directly between Series A–C engineering leadership and the top 1% of Staff/Principal ICs in AI/ML, Distributed Systems, and Security. No keyword-matching sourcers. No bloated slates. Just 3–5 calibrated builders who ship.',
+          primaryCta: 'Request a Candidate Calibration',
+          secondaryCta: 'Open 4 Interactive Leader Ledgers',
+          navCta: 'INITIATE_CALIBRATION',
+          moduleTitle: 'Hiring Leader Ledgers & Diagnostics',
+          moduleSubtitle: '4 live interactive models for Founders & VPEs. Copy any ledger summary straight into Slack or an email to your CFO.',
+          moduleBadge: 'HIRING_LEADERS [4 TOOLS]',
+          stats: [['21 Days', 'vs. 114-day avg'], ['19% Flat', 'vs. 25% agency'], ['96.8%', 'Verified Staff+'], ['Top 1%', '82% passive ICs']],
+          closingEyebrow: 'DIRECT ENCRYPTED CHANNEL // HIRING LEADERS',
+          closingHeadline: "Ready to close the Staff+ role that's blocking your roadmap?",
+          closingSubheadline: "Send us the role, the actual technical bottleneck, and your real comp band. We'll respond within 24 hours with 3 anonymized, market-calibrated profiles.",
+          closingCta: 'Request a Candidate Calibration',
+          closingSwitch: 'Switch to Staff+ Engineer Mode ⇄',
+        },
+        engineers: {
+          eyebrow: 'CONFIDENTIAL CAREER & COMP LEVERAGE // L6–L8 ENGINEERS',
+          headline: 'Bypass resume black holes. Decrypt your real 2026 market comp.',
+          subheadline: 'Built for passive Staff, Senior Staff, and Principal ICs in AI/ML, Core Infra, and Security. Get direct backchannel access to vetted CTO mandates, real equity math, and zero recruiter spam.',
+          primaryCta: 'Join the Confidential Brief',
+          secondaryCta: 'Open 4 Interactive Engineer Ledgers',
+          navCta: 'JOIN_BRIEF',
+          moduleTitle: 'Staff+ Comp, Equity & Velocity Ledgers',
+          moduleSubtitle: '4 live interactive models for Staff+ ICs. Decrypt 2026 comp bands, compare competing offers, and model dilution + tax.',
+          moduleBadge: 'STAFF+_ENGINEERS [4 TOOLS]',
+          stats: [['+$115k', 'Avg TC lift'], ['100%', 'Direct CTO intros'], ['0 Spam', 'Opt-in brief only'], ['P75–P90', '2026 comp bands']],
+          closingEyebrow: 'DIRECT ENCRYPTED CHANNEL // STAFF+ ENGINEERS',
+          closingHeadline: 'Keep one eye on the top 1% of off-market mandates.',
+          closingSubheadline: 'Tell us your stack, floor comp, and what technical problem would actually make you take a call. We only ping you when an exact-match CTO mandate clears your bar.',
+          closingCta: 'Join the Confidential Brief',
+          closingSwitch: 'Switch to Hiring Leader Mode ⇄',
+        },
+      };
+
+      window.setPersona = function (mode) {
+        if (mode !== 'leaders' && mode !== 'engineers') return;
+        activePersona = mode;
+        const copy = PERSONA_COPY[mode];
+        const activeTabCls = 'persona-tab flex items-center justify-center gap-2.5 px-4 py-3 rounded-lg font-mono text-xs sm:text-[13px] font-semibold transition-all cursor-pointer bg-emeraldDeep dark:bg-emeraldSignal text-white dark:text-obsidian shadow-emerald-glow';
+        const idleTabCls = 'persona-tab flex items-center justify-center gap-2.5 px-4 py-3 rounded-lg font-mono text-xs sm:text-[13px] font-semibold transition-all cursor-pointer text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-white bg-transparent';
+
+        document.getElementById('toggle-leaders').className = mode === 'leaders' ? activeTabCls : idleTabCls;
+        document.getElementById('toggle-engineers').className = mode === 'engineers' ? activeTabCls : idleTabCls;
+        document.getElementById('dot-leaders').className = mode === 'leaders' ? 'inline-block w-2 h-2 rounded-full bg-white dark:bg-obsidian' : 'inline-block w-2 h-2 rounded-full bg-slate-300 dark:bg-zinc-600';
+        document.getElementById('dot-engineers').className = mode === 'engineers' ? 'inline-block w-2 h-2 rounded-full bg-white dark:bg-obsidian' : 'inline-block w-2 h-2 rounded-full bg-slate-300 dark:bg-zinc-600';
+
+        decodeText(document.getElementById('hero-eyebrow'), copy.eyebrow, 360);
+        document.getElementById('hero-headline').textContent = copy.headline;
+        document.getElementById('hero-subheadline').textContent = copy.subheadline;
+        document.getElementById('hero-primary-cta-text').textContent = copy.primaryCta;
+        document.getElementById('hero-secondary-cta-text').textContent = copy.secondaryCta;
+        document.getElementById('nav-cta-label').textContent = copy.navCta;
+        copy.stats.forEach((p, i) => {
+          document.getElementById(`stat-${i + 1}`).textContent = p[0];
+          document.getElementById(`stat-${i + 1}-sub`).textContent = p[1];
+        });
+        document.getElementById('module-title').textContent = copy.moduleTitle;
+        document.getElementById('module-subtitle').textContent = copy.moduleSubtitle;
+        document.getElementById('module-mode-badge').textContent = copy.moduleBadge;
+        document.getElementById('widget-leaders').classList.toggle('hidden', mode !== 'leaders');
+        document.getElementById('widget-engineers').classList.toggle('hidden', mode !== 'engineers');
+        document.getElementById('closing-eyebrow').textContent = copy.closingEyebrow;
+        document.getElementById('closing-headline').textContent = copy.closingHeadline;
+        document.getElementById('closing-subheadline').textContent = copy.closingSubheadline;
+        document.getElementById('closing-cta-text').textContent = copy.closingCta;
+        document.getElementById('closing-switch-text').textContent = copy.closingSwitch;
+      };
+
+      window.togglePersonaAndScroll = function () {
+        setPersona(activePersona === 'leaders' ? 'engineers' : 'leaders');
+        document.getElementById('interactive-leverage').scrollIntoView({ behavior: 'smooth' });
+      };
+
+      const LEADER_TABS = ['savings', 'blast', 'grader', 'diagnostic'];
+      window.setLeaderSubTab = function (tab) {
+        const activeCls = 'px-3.5 py-2 rounded-lg font-mono text-xs font-semibold transition-all cursor-pointer bg-emeraldDeep dark:bg-emeraldSignal text-white dark:text-obsidian';
+        const idleCls = 'px-3.5 py-2 rounded-lg font-mono text-xs font-semibold transition-all cursor-pointer text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-white';
+        LEADER_TABS.forEach((t) => {
+          document.getElementById(`leader-panel-${t}`).classList.toggle('hidden', t !== tab);
+          document.getElementById(`leader-tab-${t}`).className = t === tab ? activeCls : idleCls;
+        });
+      };
+
+      const ENG_TABS = ['decryptor', 'offer', 'dilution', 'velocity'];
+      window.setEngSubTab = function (tab) {
+        const activeCls = 'px-3.5 py-2 rounded-lg font-mono text-xs font-semibold transition-all cursor-pointer bg-emeraldDeep dark:bg-emeraldSignal text-white dark:text-obsidian';
+        const idleCls = 'px-3.5 py-2 rounded-lg font-mono text-xs font-semibold transition-all cursor-pointer text-slate-600 dark:text-zinc-400 hover:text-slate-900 dark:hover:text-white';
+        ENG_TABS.forEach((t) => {
+          document.getElementById(`eng-panel-${t}`).classList.toggle('hidden', t !== tab);
+          document.getElementById(`eng-tab-${t}`).className = t === tab ? activeCls : idleCls;
+        });
+      };
+
+      /* 4. LEADER TOOL 1: 19% vs. 25% AGENCY SAVINGS */
+      function updateAgencySavings() {
+        const base = Number(document.getElementById('sav-base-slider').value);
+        const hires = Number(document.getElementById('sav-hires-slider').value);
+        const agencyFee = base * 0.25 * hires;
+        const tcFee = base * 0.19 * hires;
+        const directSaved = agencyFee - tcFee;
+        const engHrs = hires * 46;
+        const totalImpact = directSaved + engHrs * 175;
+        const seatDays = hires * 54;
+
+        document.getElementById('sav-base-val').textContent = formatUSD(base);
+        document.getElementById('sav-hires-val').textContent = hires === 1 ? '1 Hire' : `${hires} Hires`;
+        document.getElementById('sav-direct-fee').textContent = formatUSD(directSaved);
+        document.getElementById('sav-total-impact').textContent = formatUSD(totalImpact);
+        document.getElementById('sav-agency-cost').textContent = formatUSD(agencyFee);
+        document.getElementById('sav-tc-cost').textContent = formatUSD(tcFee);
+        document.getElementById('sav-eng-hrs').textContent = `${engHrs} hrs`;
+        document.getElementById('sav-days-saved').textContent = `${seatDays} seat-days`;
+
+        const scalePct = Math.min(100, Math.max(28, Math.round((agencyFee / 1375000) * 100)));
+        document.getElementById('bar-agency-fee').style.width = `${scalePct}%`;
+        document.getElementById('bar-tc-fee').style.width = `${Math.round(scalePct * 0.76)}%`;
+
+        ledgerSummaries.savings = `TALENT_CIPHER // AGENCY SAVINGS LEDGER\n• Inputs: ${hires} Staff+ hire(s) @ ${formatUSD(base)} avg base\n• Standard Agency (25%): ${formatUSD(agencyFee)}\n• TalentCipher (19%): ${formatUSD(tcFee)}\n• Direct Fee Saved: ${formatUSD(directSaved)} (-24%)\n• Total Economic Advantage (incl. ${engHrs} eng hrs saved): ${formatUSD(totalImpact)}`;
+      }
+      document.getElementById('sav-base-slider').addEventListener('input', updateAgencySavings);
+      document.getElementById('sav-hires-slider').addEventListener('input', updateAgencySavings);
+
+      /* 5. LEADER TOOL 2: BAD_HIRE_BLAST_RADIUS */
+      let blastLevel = 'l6';
+      const BLAST_BASES = { l6: { base: 270000, label: 'Staff (L6)' }, l7: { base: 325000, label: 'Sr. Staff (L7)' }, l8: { base: 390000, label: 'Principal (L8)' } };
+      function updateBlastRadius() {
+        const b = BLAST_BASES[blastLevel];
+        const months = Number(document.getElementById('blast-months-slider').value);
+        const team = Number(document.getElementById('blast-team-slider').value);
+
+        const sunkCompSev = (b.base / 12) * (months + 2); // salary paid + ~2 mos severance/payroll burden
+        const lostFee = b.base * 0.25;
+        const teamDrag = team * months * 2100; // onboarding + code rework drag
+        const roadmapSlip = (b.base * 0.35) + (team * 3500);
+        const total = sunkCompSev + lostFee + teamDrag + roadmapSlip;
+
+        document.getElementById('blast-months-val').textContent = `${months} Months`;
+        document.getElementById('blast-team-val').textContent = `${team} Engineers`;
+        document.getElementById('blast-total-cost').textContent = formatUSD(total);
+        document.getElementById('blast-comp').textContent = formatUSD(sunkCompSev);
+        document.getElementById('blast-fee').textContent = formatUSD(lostFee);
+        document.getElementById('blast-drag').textContent = formatUSD(teamDrag);
+        document.getElementById('blast-slip').textContent = formatUSD(roadmapSlip);
+
+        ledgerSummaries.blast = `TALENT_CIPHER // BAD-HIRE BLAST RADIUS\n• Role: ${b.label} | Exit at: ${months} mos | Team Impacted: ${team} eng\n• Sunk Comp & Severance: ${formatUSD(sunkCompSev)}\n• Lost 25% Agency Fee: ${formatUSD(lostFee)}\n• Team Drag + Roadmap Slip: ${formatUSD(teamDrag + roadmapSlip)}\n• TOTAL BLAST RADIUS: ${formatUSD(total)} (vs. TalentCipher 96.8% 18-mo retention)`;
+      }
+      document.querySelectorAll('.blast-level-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          blastLevel = btn.getAttribute('data-blast-level');
+          document.querySelectorAll('.blast-level-btn').forEach((s) => {
+            s.className = 'blast-level-btn px-2.5 py-2.5 rounded-lg border font-mono text-xs transition-all cursor-pointer border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/60 text-slate-600 dark:text-zinc-400';
+          });
+          btn.className = 'blast-level-btn px-2.5 py-2.5 rounded-lg border font-mono text-xs transition-all cursor-pointer border-emeraldDeep dark:border-emeraldSignal bg-emerald-50 dark:bg-emeraldSignal/10 text-slate-900 dark:text-white font-semibold';
+          updateBlastRadius();
+        });
+      });
+      document.getElementById('blast-months-slider').addEventListener('input', updateBlastRadius);
+      document.getElementById('blast-team-slider').addEventListener('input', updateBlastRadius);
+
+      /* 6. LEADER TOOL 3: INTERVIEW_LOOP_GRADER */
+      function updateLoopGrader() {
+        const toggles = document.querySelectorAll('.grader-toggle');
+        let dropoff = 8; // baseline natural attrition
+        let wastedHrs = 12;
+        const fixes = [];
+        toggles.forEach((t) => {
+          if (t.checked) {
+            dropoff += Number(t.getAttribute('data-penalty'));
+            wastedHrs += Number(t.getAttribute('data-hrs'));
+            fixes.push(t.getAttribute('data-fix'));
+          }
+        });
+        dropoff = Math.min(96, dropoff);
+        const pctEl = document.getElementById('grader-dropoff-pct');
+        const barEl = document.getElementById('grader-bar');
+        pctEl.textContent = `${dropoff}%`;
+        document.getElementById('grader-wasted-hrs').textContent = `${wastedHrs} hrs`;
+        barEl.style.width = `${dropoff}%`;
+
+        if (dropoff >= 50) {
+          pctEl.className = 'font-mono text-3xl sm:text-4xl font-bold text-amber-600 dark:text-amberWarn';
+          barEl.className = 'spring-bar h-full rounded-full bg-amber-500';
+        } else {
+          pctEl.className = 'font-mono text-3xl sm:text-4xl font-bold text-emeraldDeep dark:text-emeraldSignal';
+          barEl.className = 'spring-bar h-full rounded-full bg-emeraldDeep dark:bg-emeraldSignal';
+        }
+
+        const ul = document.getElementById('grader-blueprint-list');
+        ul.innerHTML = '';
+        if (fixes.length === 0) {
+          ul.innerHTML = '<li><strong>High-Signal Loop Verified:</strong> Your loop is calibrated for Staff+ operators. Focus on backchannel sourcing velocity.</li>';
+        } else {
+          fixes.forEach((f) => {
+            const li = document.createElement('li');
+            li.textContent = f;
+            ul.appendChild(li);
+          });
+        }
+
+        ledgerSummaries.grader = `TALENT_CIPHER // INTERVIEW LOOP GRADER\n• Predicted Staff+ Drop-Off: ${dropoff}%\n• Estimated Wasted Eng Hours / Hire: ${wastedHrs} hrs\n• Recommended Fixes:\n${fixes.length ? fixes.map((f) => `  - ${f}`).join('\n') : '  - Loop is calibrated for Staff+ ICs.'}`;
+      }
+      document.querySelectorAll('.grader-toggle').forEach((t) => t.addEventListener('change', updateLoopGrader));
+
+      /* 7. LEADER TOOL 4: OPEN-SEAT BURN DIAGNOSTIC */
+      const leaderState = { role: 'ai', stage: 'seriesbc', bottleneck: 'open90' };
+      const LEADER_BASE_BURN = { ai: { base: 54000, hours: 135, roleName: 'Founding AI Engineer' }, infra: { base: 46000, hours: 120, roleName: 'Staff Distributed Systems' }, security: { base: 49000, hours: 112, roleName: 'Principal Security Architect' } };
+      const STAGE_MULT = { seed: { mult: 0.85, label: 'Seed / A' }, seriesbc: { mult: 1.08, label: 'Series B / C' }, public: { mult: 1.32, label: 'Public' } };
+      const BOTTLENECK_DATA = {
+        open90: { mult: 1.18, hoursMult: 1.15, mythTitle: '"We just need more top-of-funnel volume to find a unicorn."', mythBody: (r, s) => `Past day 90 at ${s}, your ${r} req isn't suffering from a sourcing shortage—it's suffering from scope ambiguity and market fatigue.`, fixBody: (r) => `Pull the public job post for 14 days, sharpen the 6-month technical mandate for your ${r}, and run a quiet backchannel slate of 4 pre-calibrated builders.` },
+        closing: { mult: 1.24, hoursMult: 1.3, mythTitle: '"Our mission and equity upside should sell themselves at offer stage."', mythBody: (r, s) => `Losing ${r} finalists at ${s} means you're discovering comp or equity-liquidity objections at week 5 instead of minute 15.`, fixBody: () => `Front-load transparent total-comp math, 409A vs. preferred spread, and real technical ownership before the onsite.` },
+        onsite: { mult: 1.12, hoursMult: 1.45, mythTitle: '"A harder 6-round LeetCode + trivia loop guarantees a higher bar."', mythBody: (r, s) => `High onsite rejection for ${r} at ${s} signals a miscalibrated rubric—testing algorithmic trivia instead of production architecture tradeoffs.`, fixBody: () => `Kill generic whiteboard puzzles. Replace them with a 90-minute live architecture teardown of a real bottleneck in your codebase.` },
+        spam: { mult: 1.05, hoursMult: 1.25, mythTitle: '"Contingency agencies are free until they make a hire."', mythBody: (r, s) => `Contingency shops optimize for speed-to-submit, not calibration. Unvetted resume blasts waste senior eng cycles.`, fixBody: () => `Consolidate to one high-signal technical partner who rejects 95% of profiles before they touch your calendar.` },
+      };
+
+      function updateLeaderCalculator() {
+        const r = LEADER_BASE_BURN[leaderState.role];
+        const s = STAGE_MULT[leaderState.stage];
+        const b = BOTTLENECK_DATA[leaderState.bottleneck];
+        const monthly = r.base * s.mult * b.mult;
+        const hrs = Math.round(r.hours * b.hoursMult);
+        document.getElementById('leader-myth-title').textContent = b.mythTitle;
+        document.getElementById('leader-myth-body').textContent = b.mythBody(r.roleName, s.label);
+        document.getElementById('leader-fix-body').textContent = b.fixBody(r.roleName);
+        document.getElementById('leader-monthly-burn').textContent = formatUSD(monthly);
+        document.getElementById('leader-total-burn').textContent = formatUSD(monthly * 3);
+        document.getElementById('leader-eng-hours').textContent = `${hrs} hrs`;
+
+        ledgerSummaries.diagnostic = `TALENT_CIPHER // OPEN-SEAT BURN DIAGNOSTIC\n• Role: ${r.roleName} (${s.label})\n• Est. Monthly Burn: ${formatUSD(monthly)} | 90-Day Seat Tax: ${formatUSD(monthly * 3)}\n• Eng Hours Burned: ${hrs} hrs\n• Fix: ${b.fixBody(r.roleName)}`;
+      }
+
+      /* 8. ENGINEER TOOL 1: COMP BAND DECRYPTOR */
+      const engState = { domain: 'aiml', level: 'l6', engStage: 'preipo' };
+      const DOMAIN_MULT = { aiml: { base: 1.08, eq: 1.22, label: 'AI/ML' }, infra: { base: 1.0, eq: 1.0, label: 'CORE INFRA' }, security: { base: 1.03, eq: 1.06, label: 'SECURITY' } };
+      const LEVEL_BASE = { l6: { baseMin: 245, baseMax: 280, eqMin: 210, eqMax: 295, signMin: 35, signMax: 65, label: 'L6 STAFF' }, l7: { baseMin: 285, baseMax: 335, eqMin: 340, eqMax: 490, signMin: 60, signMax: 110, label: 'L7 SR. STAFF' }, l8: { baseMin: 340, baseMax: 410, eqMin: 520, eqMax: 820, signMin: 100, signMax: 185, label: 'L8 PRINCIPAL' } };
+      const ENG_STAGE_MOD = {
+        ab: { baseMult: 0.94, eqMult: 0.92, signMult: 0.65, label: 'SERIES A/B', liquidity: 'Illiquid options (0.25% – 1.2%)', lev1: 'Demand fully diluted share count, last preferred price, and liquidation preference stack.', lev2: 'Negotiate a 7-to-10-year post-termination exercise window and early-exercise 83(b) rights.' },
+        preipo: { baseMult: 1.0, eqMult: 1.1, signMult: 1.0, label: 'LATE PRE-IPO', liquidity: 'Annual tender / secondary access', lev1: 'Demand the most recent 409A vs. preferred share spread and written tender offer eligibility.', lev2: 'Anchor sign-on cash to your unvested next-6-month cliff + annual bonus foregone.' },
+        bigtech: { baseMult: 1.04, eqMult: 1.08, signMult: 1.25, label: 'PUBLIC BIG TECH', liquidity: 'Liquid quarterly RSU vesting', lev1: 'Bring a competing Frontier AI or Pre-IPO term sheet to unlock VP sign-off on Year-1/2 sign-on.', lev2: 'Verify annual refresher targets at "Meets" vs. "Exceeds" ratings to avoid the Year-5 cliff.' },
+      };
+
+      function updateEngineerDecryptor() {
+        const d = DOMAIN_MULT[engState.domain];
+        const l = LEVEL_BASE[engState.level];
+        const s = ENG_STAGE_MOD[engState.engStage];
+        const baseMin = Math.round((l.baseMin * d.base * s.baseMult) / 5) * 5;
+        const baseMax = Math.round((l.baseMax * d.base * s.baseMult) / 5) * 5;
+        const eqMin = Math.round((l.eqMin * d.eq * s.eqMult) / 5) * 5;
+        const eqMax = Math.round((l.eqMax * d.eq * s.eqMult) / 5) * 5;
+        const signMin = Math.round((l.signMin * s.signMult) / 5) * 5;
+        const signMax = Math.round((l.signMax * s.signMult) / 5) * 5;
+        const tcMin = baseMin + eqMin + Math.round(signMin * 0.5);
+        const tcMax = baseMax + eqMax + signMax;
+
+        document.getElementById('eng-tc-range').textContent = `$${tcMin}k – $${tcMax}k`;
+        document.getElementById('eng-liquidity-note').textContent = s.liquidity;
+        document.getElementById('eng-base').textContent = `$${baseMin}k – $${baseMax}k`;
+        document.getElementById('eng-equity').textContent = `$${eqMin}k – $${eqMax}k/yr`;
+        document.getElementById('eng-signon').textContent = `$${signMin}k – $${signMax}k`;
+        document.getElementById('eng-lev-1').textContent = s.lev1;
+        document.getElementById('eng-lev-2').textContent = s.lev2;
+
+        ledgerSummaries.comp = `TALENT_CIPHER // 2026 COMP BAND (${d.label} · ${l.label} · ${s.label})\n• Year-1 TC: $${tcMin}k – $${tcMax}k\n• Base: $${baseMin}k – $${baseMax}k | Equity: $${eqMin}k – $${eqMax}k/yr | Sign-On: $${signMin}k – $${signMax}k`;
+      }
+
+      /* 9. ENGINEER TOOL 2: OFFER WATERFALL */
+      let activeScenario = 'base';
+      const SCENARIO_MULT = { bear: { mult: 0.35, note: 'At 0.35x (down-round)' }, base: { mult: 1.2, note: 'At 1.2x net of dilution' }, bull: { mult: 3.0, note: 'At 3.0x breakout exit' } };
+      function updateOfferWaterfall() {
+        const aBase = Math.max(0, Number(document.getElementById('offA-base').value) || 0) * 1000;
+        const aEq = Math.max(0, Number(document.getElementById('offA-eq').value) || 0) * 1000;
+        const aSign = Math.max(0, Number(document.getElementById('offA-sign').value) || 0) * 1000;
+        const bBase = Math.max(0, Number(document.getElementById('offB-base').value) || 0) * 1000;
+        const bEq = Math.max(0, Number(document.getElementById('offB-eq').value) || 0) * 1000;
+        const bSign = Math.max(0, Number(document.getElementById('offB-sign').value) || 0) * 1000;
+        const sc = SCENARIO_MULT[activeScenario];
+        const totalA = aBase * 4 + aEq + aSign;
+        const totalB = bBase * 4 + bEq * sc.mult + bSign;
+        const maxVal = Math.max(totalA, totalB, 1);
+
+        document.getElementById('bar-offA').style.width = `${Math.round((totalA / maxVal) * 100)}%`;
+        document.getElementById('bar-offB').style.width = `${Math.round((totalB / maxVal) * 100)}%`;
+        document.getElementById('out-offA-4yr').textContent = formatUSD(totalA);
+        document.getElementById('out-offA-yr').textContent = `$${Math.round(totalA / 4000)}k/yr`;
+        document.getElementById('out-offB-4yr').textContent = formatUSD(totalB);
+        document.getElementById('out-offB-yr').textContent = `$${Math.round(totalB / 4000)}k/yr`;
+        document.getElementById('out-offB-scenario-note').textContent = sc.note;
+
+        const diff = totalB - totalA;
+        const verdict = document.getElementById('offer-verdict-text');
+        verdict.textContent = diff >= 0
+          ? `Under the ${activeScenario.toUpperCase()} case, Offer B clears Offer A by ${formatUSD(diff)} over 4 years—provided you lock in a 10-year post-termination exercise window.`
+          : `Under the ${activeScenario.toUpperCase()} case, Offer A's liquid RSUs beat Offer B by ${formatUSD(Math.abs(diff))}. Use Offer A to push Offer B for higher sign-on cash.`;
+
+        ledgerSummaries.offer = `TALENT_CIPHER // 4-YR OFFER WATERFALL (${activeScenario.toUpperCase()})\n• Offer A (Public): ${formatUSD(totalA)} ($${Math.round(totalA / 4000)}k/yr)\n• Offer B (Startup): ${formatUSD(totalB)} ($${Math.round(totalB / 4000)}k/yr)\n• Delta: ${diff >= 0 ? 'Offer B +' : 'Offer A +'}${formatUSD(Math.abs(diff))}`;
+      }
+      document.querySelectorAll('.offer-input').forEach((inp) => inp.addEventListener('input', updateOfferWaterfall));
+      document.querySelectorAll('.scenario-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeScenario = btn.getAttribute('data-scenario');
+          document.querySelectorAll('.scenario-btn').forEach((s) => s.className = 'scenario-btn px-2 py-2 rounded-lg border font-mono text-xs transition-all cursor-pointer border-slate-200 dark:border-borderDark bg-slate-50 dark:bg-obsidian/60 text-slate-600 dark:text-zinc-400');
+          btn.className = 'scenario-btn px-2 py-2 rounded-lg border font-mono text-xs transition-all cursor-pointer border-emeraldDeep dark:border-emeraldSignal bg-emerald-50 dark:bg-emeraldSignal/10 text-slate-900 dark:text-white font-semibold';
+          updateOfferWaterfall();
+        });
+      });
+
+      /* 10. ENGINEER TOOL 3: EQUITY DILUTION & TAX LEDGER */
+      function updateDilutionLedger() {
+        const grant = Number(document.getElementById('dil-grant-slider').value);
+        const rounds = Number(document.getElementById('dil-rounds-slider').value);
+        const exitMult = Number(document.getElementById('dil-exit-slider').value);
+        const dilutionFactor = Math.pow(0.82, rounds); // ~18% dilution per round
+        const dilutionPct = Math.round((1 - dilutionFactor) * 100);
+        const gross = grant * exitMult * dilutionFactor;
+        const tax = gross * 0.28;
+        const net = gross - tax;
+        const windowVal = grant * 0.3;
+
+        document.getElementById('dil-grant-val').textContent = formatUSD(grant);
+        document.getElementById('dil-rounds-val').textContent = `${rounds} Round${rounds === 1 ? '' : 's'} (~${dilutionPct}% Dilution)`;
+        document.getElementById('dil-exit-val').textContent = `${exitMult.toFixed(1)}x`;
+        document.getElementById('dil-net-payout').textContent = formatUSD(net);
+        document.getElementById('dil-window-val').textContent = `+${formatUSD(windowVal)}`;
+        document.getElementById('dil-gross').textContent = formatUSD(gross);
+        document.getElementById('dil-tax').textContent = `-${formatUSD(tax)}`;
+        document.getElementById('dil-amt-flag').textContent = grant >= 800000 ? 'HIGH — NEGOTIATE PTE' : 'MODERATE — CHECK 409A';
+
+        ledgerSummaries.dilution = `TALENT_CIPHER // EQUITY DILUTION & TAX LEDGER\n• Paper Grant: ${formatUSD(grant)} | Future Rounds: ${rounds} (~${dilutionPct}% dilution) | Exit: ${exitMult.toFixed(1)}x\n• Gross Exit Value: ${formatUSD(gross)} | Est. Tax (28%): -${formatUSD(tax)}\n• NET POST-TAX PAYOUT: ${formatUSD(net)}`;
+      }
+      ['dil-grant-slider', 'dil-rounds-slider', 'dil-exit-slider'].forEach((id) => document.getElementById(id).addEventListener('input', updateDilutionLedger));
+
+      /* 11. ENGINEER TOOL 4: TIME-TO-SHIP VELOCITY */
+      function updateVelocityLedger() {
+        const tc = Number(document.getElementById('vel-tc-slider').value);
+        const raise = Number(document.getElementById('vel-raise-slider').value);
+        const captured = (raise / 365) * 93;
+        document.getElementById('vel-tc-val').textContent = formatUSD(tc);
+        document.getElementById('vel-raise-val').textContent = `+${formatUSD(raise)}/yr`;
+        document.getElementById('vel-captured').textContent = `+${formatUSD(captured)}`;
+        ledgerSummaries.velocity = `TALENT_CIPHER // TIME-TO-SHIP VELOCITY\n• Target TC: ${formatUSD(tc)} (+${formatUSD(raise)}/yr lift)\n• 93-Day Faster Close (21d vs. 114d) Captures: +${formatUSD(captured)} in Year-1 earnings & +6.5 sprints shipped.`;
+      }
+      ['vel-tc-slider', 'vel-raise-slider'].forEach((id) => document.getElementById(id).addEventListener('input', updateVelocityLedger));
+
+      /* 12. FUNNEL SIMULATOR */
+      window.setFunnelMode = function (mode) {
+        const isTC = mode === 'tc';
+        const activeBtn = 'px-3.5 py-2 rounded-md font-mono text-xs font-semibold transition-all cursor-pointer bg-emeraldDeep dark:bg-emeraldSignal text-white dark:text-obsidian';
+        const idleBtn = 'px-3.5 py-2 rounded-md font-mono text-xs font-semibold transition-all cursor-pointer text-slate-600 dark:text-zinc-400';
+        document.getElementById('funnel-btn-tc').className = isTC ? activeBtn : idleBtn;
+        document.getElementById('funnel-btn-agency').className = !isTC ? activeBtn : idleBtn;
+        const d = isTC
+          ? { vals: ['5', '4', '3', '2', '1 (21d)'], w: [100, 80, 60, 40, 92], s: ['Pre-calibrated ICs', '80% pass rate', 'Live arch teardown', 'Comp pre-aligned', '92% offer acceptance'], sum: '<strong class="text-emeraldDeep dark:text-emeraldSignal">TALENT_CIPHER:</strong> 14 total engineering interview hours spent to close 1 Staff+ hire.', tag: 'SIGNAL_EFFICIENCY: 94%' }
+          : { vals: ['48', '11', '4', '2', '0–1 (114d)'], w: [100, 23, 12, 8, 35], s: ['Keyword-matched spam', '77% screen drop-off', 'LeetCode attrition', 'Comp/scope mismatch', '65% offer decline rate'], sum: '<strong class="text-amber-600 dark:text-amberWarn">STANDARD AGENCY:</strong> 86+ engineering hours burned screening uncalibrated resumes.', tag: 'SIGNAL_EFFICIENCY: 18%' };
+        for (let i = 0; i < 5; i++) {
+          document.getElementById(`fn-val-${i + 1}`).textContent = d.vals[i];
+          const bar = document.getElementById(`fn-bar-${i + 1}`);
+          bar.style.width = `${d.w[i]}%`;
+          bar.className = isTC ? 'spring-bar h-full rounded-full bg-emeraldDeep dark:bg-emeraldSignal' : 'spring-bar h-full rounded-full bg-amber-500';
+          document.getElementById(`fn-sub-${i + 1}`).textContent = d.s[i];
+        }
+        document.getElementById('funnel-summary').innerHTML = d.sum;
+        document.getElementById('funnel-efficiency-tag').textContent = d.tag;
+      };
+
+      function bindCalculatorGroup(selector, stateObj, callback) {
+        document.querySelectorAll(selector).forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const group = btn.getAttribute('data-group');
+            stateObj[group] = btn.getAttribute('data-value');
+            document.querySelectorAll(`${selector}[data-group="${group}"]`).forEach((sib) => {
+              sib.classList.remove('border-emeraldDeep', 'dark:border-emeraldSignal', 'bg-emerald-50', 'dark:bg-emeraldSignal/10', 'text-slate-900', 'dark:text-white', 'font-semibold');
+              sib.classList.add('border-slate-200', 'dark:border-borderDark', 'bg-slate-50', 'dark:bg-obsidian/60', 'text-slate-600', 'dark:text-zinc-400');
+            });
+            btn.classList.remove('border-slate-200', 'dark:border-borderDark', 'bg-slate-50', 'dark:bg-obsidian/60', 'text-slate-600', 'dark:text-zinc-400');
+            btn.classList.add('border-emeraldDeep', 'dark:border-emeraldSignal', 'bg-emerald-50', 'dark:bg-emeraldSignal/10', 'text-slate-900', 'dark:text-white', 'font-semibold');
+            callback();
+          });
+        });
+      }
+
+      /* 13. COMMAND PALETTE */
+      const cmdModal = document.getElementById('cmd-palette-modal');
+      const cmdInput = document.getElementById('cmd-search-input');
+      const cmdList = document.getElementById('cmd-results-list');
+      const COMMANDS = [
+        { label: '19% vs. 25% Agency Savings Ledger', tag: 'LEADER', action: () => { setPersona('leaders'); setLeaderSubTab('savings'); document.getElementById('interactive-leverage').scrollIntoView({ behavior: 'smooth' }); } },
+        { label: 'Bad-Hire Blast Radius Ledger', tag: 'LEADER', action: () => { setPersona('leaders'); setLeaderSubTab('blast'); document.getElementById('interactive-leverage').scrollIntoView({ behavior: 'smooth' }); } },
+        { label: 'Interview Loop Grader', tag: 'LEADER', action: () => { setPersona('leaders'); setLeaderSubTab('grader'); document.getElementById('interactive-leverage').scrollIntoView({ behavior: 'smooth' }); } },
+        { label: '2026 Staff+ Comp Band Decryptor', tag: 'ENGINEER', action: () => { setPersona('engineers'); setEngSubTab('decryptor'); document.getElementById('interactive-leverage').scrollIntoView({ behavior: 'smooth' }); } },
+        { label: 'Equity Dilution & Tax Ledger', tag: 'ENGINEER', action: () => { setPersona('engineers'); setEngSubTab('dilution'); document.getElementById('interactive-leverage').scrollIntoView({ behavior: 'smooth' }); } },
+        { label: 'Decrypt All Case Study Dossiers', tag: 'ACTION', action: () => { document.getElementById('decrypted-placements').scrollIntoView({ behavior: 'smooth' }); decryptAllRedactions(); } },
+        { label: 'Toggle Light / Dark Theme', tag: 'THEME', action: () => toggleTheme() },
+      ];
+      let filteredCommands = [...COMMANDS];
+      function renderCommands(q = '') {
+        filteredCommands = COMMANDS.filter((c) => c.label.toLowerCase().includes(q.toLowerCase()) || c.tag.toLowerCase().includes(q.toLowerCase()));
+        cmdList.innerHTML = '';
+        filteredCommands.forEach((cmd) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'w-full flex items-center justify-between px-3 py-2.5 rounded-lg text-left text-xs sm:text-sm hover:bg-emerald-50 dark:hover:bg-emeraldSignal/15 text-slate-700 dark:text-zinc-300 cursor-pointer';
+          btn.innerHTML = `<span class="font-mono">${cmd.label}</span><span class="font-mono text-[10px] px-2 py-0.5 rounded bg-slate-100 dark:bg-obsidian border border-slate-200 dark:border-borderDark text-emeraldDeep dark:text-emeraldSignal">${cmd.tag}</span>`;
+          btn.addEventListener('click', () => { closeCmdPalette(); cmd.action(); });
+          cmdList.appendChild(btn);
+        });
+      }
+      window.openCmdPalette = function () { cmdInput.value = ''; renderCommands(''); cmdModal.classList.remove('hidden'); cmdModal.classList.add('flex'); setTimeout(() => cmdInput.focus(), 40); };
+      window.closeCmdPalette = function () { cmdModal.classList.add('hidden'); cmdModal.classList.remove('flex'); };
+      cmdInput.addEventListener('input', (e) => renderCommands(e.target.value));
+      cmdInput.addEventListener('keydown', (e) => { if (e.key === 'Enter' && filteredCommands.length) { e.preventDefault(); closeCmdPalette(); filteredCommands[0].action(); } });
+      cmdModal.addEventListener('click', (e) => { if (e.target === cmdModal) closeCmdPalette(); });
+      document.addEventListener('keydown', (e) => {
+        if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); cmdModal.classList.contains('hidden') ? openCmdPalette() : closeCmdPalette(); }
+        else if (e.key === 'Escape') { closeCmdPalette(); closeIntakeModal(); }
+      });
+
+      /* 14. INTAKE MODAL */
+      const modalEl = document.getElementById('intake-modal');
+      const formView = document.getElementById('modal-form-view');
+      const successView = document.getElementById('modal-success-view');
+      const intakeForm = document.getElementById('intake-form');
+      const formError = document.getElementById('form-error');
+
+      window.setModalMode = function (mode) {
+        modalMode = mode === 'engineers' ? 'engineers' : 'leaders';
+        const activeM = 'py-2 rounded-md font-mono text-xs font-semibold transition-all cursor-pointer bg-emeraldDeep dark:bg-emeraldSignal text-white dark:text-obsidian';
+        const idleM = 'py-2 rounded-md font-mono text-xs font-semibold transition-all cursor-pointer text-slate-600 dark:text-zinc-400';
+        document.getElementById('modal-tab-leaders').className = modalMode === 'leaders' ? activeM : idleM;
+        document.getElementById('modal-tab-engineers').className = modalMode === 'engineers' ? activeM : idleM;
+        if (modalMode === 'leaders') {
+          document.getElementById('modal-channel-tag').textContent = 'CHANNEL // CANDIDATE_CALIBRATION';
+          document.getElementById('modal-title').textContent = 'Request a Candidate Calibration';
+          document.getElementById('modal-desc').textContent = 'Tell us the role and the real technical bottleneck. We reply within 24 hours with calibrated market signal.';
+          document.getElementById('label-email').textContent = 'Work Email *';
+          document.getElementById('label-primary').textContent = 'Company & Stage *';
+          document.getElementById('modal-submit-label').textContent = 'TRANSMIT_CALIBRATION';
+          document.getElementById('success-message').textContent = 'A principal partner will review your calibration brief and send 3 anonymized market profiles within 24 hours.';
+        } else {
+          document.getElementById('modal-channel-tag').textContent = 'CHANNEL // CONFIDENTIAL_BRIEF';
+          document.getElementById('modal-title').textContent = 'Join the Confidential Brief';
+          document.getElementById('modal-desc').textContent = 'Off-market Staff+ & Principal mandates only. We never share your profile without explicit written opt-in.';
+          document.getElementById('label-email').textContent = 'Personal Email *';
+          document.getElementById('label-primary').textContent = 'Current Level / LinkedIn or GitHub *';
+          document.getElementById('modal-submit-label').textContent = 'JOIN_ENCRYPTED_BRIEF';
+          document.getElementById('success-message').textContent = 'Your confidential profile is encrypted. We will only reach out when a direct CTO/VPE mandate matches your bar.';
+        }
+      };
+
+      window.openIntakeModal = function (overrideMode) {
+        setModalMode(overrideMode || activePersona);
+        formError.classList.add('hidden'); successView.classList.add('hidden'); formView.classList.remove('hidden');
+        modalEl.classList.remove('hidden'); modalEl.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+        setTimeout(() => document.getElementById('input-name').focus(), 60);
+      };
+      window.closeIntakeModal = function () { modalEl.classList.add('hidden'); modalEl.classList.remove('flex'); document.body.style.overflow = ''; };
+      modalEl.addEventListener('click', (e) => { if (e.target === modalEl) closeIntakeModal(); });
+      intakeForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('input-name').value.trim();
+        const email = document.getElementById('input-email').value.trim();
+        const primary = document.getElementById('input-primary').value.trim();
+        if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !primary) { formError.classList.remove('hidden'); return; }
+        formError.classList.add('hidden');
+        document.getElementById('success-ref-id').textContent = `TC-${modalMode === 'leaders' ? 'CAL' : 'BRF'}-2026-${Math.floor(1000 + Math.random() * 9000)}`;
+        formView.classList.add('hidden'); successView.classList.remove('hidden');
+        intakeForm.reset();
+      });
+
+      /* Mobile Menu */
+      const mobileToggle = document.getElementById('mobile-menu-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (mobileToggle && mobileMenu) {
+        mobileToggle.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        document.querySelectorAll('.mobile-nav-link').forEach((link) => link.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+      }
+
+      /* Boot all 8 interactive ledgers */
+      bindCalculatorGroup('.leader-btn', leaderState, updateLeaderCalculator);
+      bindCalculatorGroup('.eng-btn', engState, updateEngineerDecryptor);
+      updateAgencySavings();
+      updateBlastRadius();
+      updateLoopGrader();
+      updateLeaderCalculator();
+      updateEngineerDecryptor();
+      updateOfferWaterfall();
+      updateDilutionLedger();
+      updateVelocityLedger();
+
+      window.addEventListener('DOMContentLoaded', () => {
+        const eyebrow = document.getElementById('hero-eyebrow');
+        if (eyebrow) decodeText(eyebrow, eyebrow.getAttribute('data-text'), 520);
+      });
+    })();
+  </script>
+</body>
+</html>
